@@ -23,10 +23,10 @@ export const company = {
 export const categories = [
   { slug: 'dilutions', name: 'Dilutions', text: 'Homoeopathic preparations in a range of potencies.' },
   { slug: 'mother-tinctures', name: 'Mother Tinctures', text: 'Base extracts from which potencies are prepared.' },
-  { slug: 'biochemics', name: 'Biochemics', text: 'Tissue salt tablets and combinations.' },
-  { slug: 'drops-syrups', name: 'Drops & Syrups', text: 'Liquid formulations.' },
+  { slug: 'biochemics', name: 'Drops', text: 'Liquid dilutions.' },
+  { slug: 'drops-syrups', name: 'Syrups & Tonics', text: 'Liquid formulations.' },
   { slug: 'tablets', name: 'Tablets', text: 'Tablet formulations.' },
-  { slug: 'ointments', name: 'Ointments', text: 'Preparations for external use.' },
+  { slug: 'ointments', name: 'Oils & Lotion', text: 'Preparations for external use.' },
 ];
 
 // Sheets from the printed catalogue (texon_homyopathic). Page matches the file name.
