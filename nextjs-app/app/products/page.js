@@ -5,6 +5,8 @@ import { catalogue, categories, company } from '../data';
 export const metadata = { title: 'Our Products' };
 
 export default function Products() {
+  const productSheets = catalogue.filter((item) => typeof item.page === 'number');
+
   return (
     <>
       <PageTitle>Our Products</PageTitle>
@@ -23,13 +25,29 @@ export default function Products() {
       <section className="tint">
         <div className="wrap section">
           <h2>Product Catalogue</h2>
-          <p>Every sheet from the company catalogue. Open a sheet to view it full size.</p>
-          <div className="catalog">
-            {catalogue.map((item) => (
-              <a key={item.page} href={`/catalog/${item.page}.jpg`} target="_blank" rel="noreferrer">
-                <img src={`/catalog/${item.page}.jpg`} alt={item.ailment ? `${item.name}: ${item.ailment}` : item.name} />
-                <span><strong>{item.name}</strong>{item.ailment ? <small>{item.ailment}</small> : null}</span>
-              </a>
+          <p>Browse each product template and find its benefits and composition details.</p>
+          <div className="catalog-list">
+            {productSheets.map((item) => (
+              <article className="catalog-row" key={item.page}>
+                <a className="catalog-template" href={`/catalog/${item.page}.jpg`} target="_blank" rel="noreferrer" aria-label={`Open ${item.name} catalogue sheet`}>
+                  <img src={`/catalog/${item.page}.jpg`} alt={item.name} />
+                </a>
+                <div className="catalog-details">
+                  <span className="catalog-number">Sheet {item.page}</span>
+                  <h3>{item.name}</h3>
+                  {item.ailment ? (
+                    <div className="catalog-info">
+                      <strong>Benefits / Indications</strong>
+                      <p>{item.ailment}</p>
+                    </div>
+                  ) : null}
+                  <div className="catalog-info">
+                    <strong>Composition</strong>
+                    <p>{item.composition || 'The complete composition is printed on the catalogue template.'}</p>
+                  </div>
+                  <a className="btn catalogue-enquire" href={`mailto:${company.email}?subject=${encodeURIComponent('Product enquiry: ' + item.name)}`}>Enquire</a>
+                </div>
+              </article>
             ))}
           </div>
         </div>

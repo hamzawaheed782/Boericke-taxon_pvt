@@ -33,7 +33,7 @@ export const categories = [
 export const catalogue = [
   { page: 'COVER', name: 'Cover' },
   { page: 'INDEX', name: 'Therapeutic index' },
-  { page: 1, name: 'Acidin Syrup', ailment: 'Antacid and anti-flatulent' },
+  { page: 1, name: 'Acidin Syrup', ailment: 'Antacid and anti-flatulent', composition: 'Alumina 1X, Belladonna, Carica Papaya, Colocynth, Lycopodium, Nux Vomica, syrup base and flavouring agents.' },
   { page: 2, name: 'Acidin Tablets', ailment: 'Suppresses the secretion of acid' },
   { page: 3, name: 'Alfalfa Tonic', ailment: 'General tonic for the family' },
   { page: 4, name: 'Allerdin Drops', ailment: 'For all kinds of allergies' },
@@ -59,7 +59,7 @@ export const catalogue = [
   { page: 24, name: 'Leucoderm Oil', ailment: 'For white patches' },
   { page: 25, name: 'Leucoderm Tablets', ailment: 'For white patches' },
   { page: 26, name: 'Leucodin Syrup', ailment: 'For leucorrhoea' },
-  { page: 27, name: 'Livdin Liver Tonic', ailment: 'For the liver' },
+  { page: 27, name: 'Livdin Liver Tonic', ailment: 'For the liver', composition: 'Each 10 ml contains Carduus Marianus 3X, Carica Papaya 2X, Chelidonium 1X, Chionanthus 1X, Kalmegh 2X, Myrica Cerifera 1X and syrup base.' },
   { page: 28, name: 'Maltodin Malt', ailment: 'For family health' },
   { page: 29, name: 'Medi-Piles Syrup', ailment: 'For piles, fistula and fissure' },
   { page: 30, name: 'Medi-Piles Tablets', ailment: 'Relieves piles' },
