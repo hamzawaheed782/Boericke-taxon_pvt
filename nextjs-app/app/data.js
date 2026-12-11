@@ -4,7 +4,7 @@ export const company = {
   name: 'Boericke & Taxon Labs',
   legalName: 'Boericke & Taxon Labs Private Limited',
   tagline: 'B.T. For Better Life',
-  email: 'boericke.taxon@yahoo.com',
+  email: 'boericke_taxon@yahoo.com',
   addresses: [
     { city: 'Kanpur', lines: ['106/382, P. Road, Kanpur,', 'Uttar Pradesh – 208012, India'] },
     { city: 'Mau', lines: ['Tajuddin Masjid, Raghunathpura, Near Bhusa Singh,', 'Mau, Uttar Pradesh – 275101, India'] },
