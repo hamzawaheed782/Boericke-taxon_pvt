@@ -22,18 +22,18 @@ export const company = {
 // CONFIRM these match what the company actually offers before publishing.
 export const categories = [
   { slug: 'dilutions', name: 'Dilutions', text: 'Homoeopathic preparations in a range of potencies.' },
+  { slug: 'biochemics', name: 'Drops', text: 'Liquid dilutions.' },
   { slug: 'mother-tinctures', name: 'Mother Tinctures', text: 'Base extracts from which potencies are prepared.' },
-  { slug: 'biochemics', name: 'Biochemics', text: 'Tissue salt tablets and combinations.' },
-  { slug: 'drops-syrups', name: 'Drops & Syrups', text: 'Liquid formulations.' },
+  { slug: 'syrup', name: 'Syrups & Tonics', text: 'Liquid formulations.' },
   { slug: 'tablets', name: 'Tablets', text: 'Tablet formulations.' },
-  { slug: 'ointments', name: 'Ointments', text: 'Preparations for external use.' },
+  { slug: 'ointments', name: 'Oils & Lotion', text: 'Preparations for external use.' },
 ];
 
 // Sheets from the printed catalogue (texon_homyopathic). Page matches the file name.
 export const catalogue = [
   { page: 'COVER', name: 'Cover' },
   { page: 'INDEX', name: 'Therapeutic index' },
-  { page: 1, name: 'Acidin Syrup', ailment: 'Antacid and anti-flatulent' },
+  { page: 1, name: 'Acidin Syrup', ailment: 'Antacid and anti-flatulent', composition: 'Alumina 1X, Belladonna, Carica Papaya, Colocynth, Lycopodium, Nux Vomica, syrup base and flavouring agents.' },
   { page: 2, name: 'Acidin Tablets', ailment: 'Suppresses the secretion of acid' },
   { page: 3, name: 'Alfalfa Tonic', ailment: 'General tonic for the family' },
   { page: 4, name: 'Allerdin Drops', ailment: 'For all kinds of allergies' },
@@ -59,7 +59,7 @@ export const catalogue = [
   { page: 24, name: 'Leucoderm Oil', ailment: 'For white patches' },
   { page: 25, name: 'Leucoderm Tablets', ailment: 'For white patches' },
   { page: 26, name: 'Leucodin Syrup', ailment: 'For leucorrhoea' },
-  { page: 27, name: 'Livdin Liver Tonic', ailment: 'For the liver' },
+  { page: 27, name: 'Livdin Liver Tonic', ailment: 'For the liver', composition: 'Each 10 ml contains Carduus Marianus 3X, Carica Papaya 2X, Chelidonium 1X, Chionanthus 1X, Kalmegh 2X, Myrica Cerifera 1X and syrup base.' },
   { page: 28, name: 'Maltodin Malt', ailment: 'For family health' },
   { page: 29, name: 'Medi-Piles Syrup', ailment: 'For piles, fistula and fissure' },
   { page: 30, name: 'Medi-Piles Tablets', ailment: 'Relieves piles' },
