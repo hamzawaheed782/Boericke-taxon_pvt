@@ -11,9 +11,7 @@ export default function Footer() {
         </div>
         <div>
           <h3>Support</h3>
-          {company.addresses.map((a) => (
-            <p key={a.city}><b>{a.city}</b><br />{a.lines.join(' ')}</p>
-          ))}
+          <p><b>Customer Care</b><br /><a href={`tel:${company.customerCare}`}>{company.customerCare}</a></p>
           <p><a href={`mailto:${company.email}`}>{company.email}</a></p>
         </div>
         <div>

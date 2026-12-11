@@ -5,10 +5,7 @@ export const company = {
   legalName: 'Boericke & Taxon Labs Private Limited',
   tagline: 'B.T. For Better Life',
   email: 'boericke_taxon@yahoo.com',
-  addresses: [
-    { city: 'Kanpur', lines: ['106/382, P. Road, Kanpur,', 'Uttar Pradesh – 208012, India'] },
-    { city: 'Mau', lines: ['Tajuddin Masjid, Raghunathpura, Near Bhusa Singh,', 'Mau, Uttar Pradesh – 275101, India'] },
-  ],
+  customerCare: '8004920701',
   facts: [
     ['Company name', 'Boericke & Taxon Labs Private Limited'],
     ['Company type', 'Private Limited Company (Unlisted)'],

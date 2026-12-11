@@ -8,14 +8,13 @@ export default function Contact() {
     <>
       <PageTitle>Contact Us</PageTitle>
       <section className="wrap section">
+        <p className="order-intro">To place an order, please call our customer care number or email us. Our team will be happy to assist you.</p>
         <div className="grid">
-          {company.addresses.map((a) => (
-            <div className="box" key={a.city}>
-              <h2>{a.city}</h2>
-              <p>{a.lines[0]}<br />{a.lines[1]}</p>
-              <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(a.lines.join(' '))}`} target="_blank" rel="noreferrer">View on map</a>
-            </div>
-          ))}
+          <div className="box">
+            <h2>Customer Care</h2>
+            <p><a href={`tel:${company.customerCare}`}>{company.customerCare}</a></p>
+            <a className="btn" href={`tel:${company.customerCare}`}>Call Customer Care</a>
+          </div>
           <div className="box">
             <h2>Email</h2>
             <p><a href={`mailto:${company.email}`}>{company.email}</a></p>

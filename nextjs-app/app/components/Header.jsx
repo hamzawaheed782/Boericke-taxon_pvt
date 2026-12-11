@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { company, nav } from '../data';
@@ -7,14 +7,12 @@ import { company, nav } from '../data';
 export default function Header() {
   const [open, setOpen] = useState(false);
   const path = usePathname();
-  useEffect(() => setOpen(false), [path]);
 
   return (
     <header className="header">
       <div className="topbar">
         <div className="wrap">
           <span>{company.tagline}</span>
-          <a href={`mailto:${company.email}`}>{company.email}</a>
         </div>
       </div>
       <div className="wrap mainbar">
