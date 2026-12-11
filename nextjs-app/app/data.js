@@ -22,9 +22,9 @@ export const company = {
 // CONFIRM these match what the company actually offers before publishing.
 export const categories = [
   { slug: 'dilutions', name: 'Dilutions', text: 'Homoeopathic preparations in a range of potencies.' },
-  { slug: 'mother-tinctures', name: 'Mother Tinctures', text: 'Base extracts from which potencies are prepared.' },
   { slug: 'biochemics', name: 'Drops', text: 'Liquid dilutions.' },
-  { slug: 'drops-syrups', name: 'Syrups & Tonics', text: 'Liquid formulations.' },
+  { slug: 'mother-tinctures', name: 'Mother Tinctures', text: 'Base extracts from which potencies are prepared.' },
+  { slug: 'syrup', name: 'Syrups & Tonics', text: 'Liquid formulations.' },
   { slug: 'tablets', name: 'Tablets', text: 'Tablet formulations.' },
   { slug: 'ointments', name: 'Oils & Lotion', text: 'Preparations for external use.' },
 ];
