@@ -18,5 +18,9 @@ export function findImage(name) {
   return f ? url(f) : null;
 }
 
-/** All banner-1, banner-2, ... images. */
-export const findBanners = () => files().filter((f) => /^banner-\d+\./i.test(f)).map(url);
+/** All cropped homepage banners first, then regular banner images. */
+export const findBanners = () => {
+  const cropped = files().filter((f) => /^cropped_banner-\d+/i.test(f)).map(url);
+  const regular = files().filter((f) => /^banner-\d+/i.test(f) && !/^cropped_banner-/i.test(f)).map(url);
+  return cropped.length ? cropped : regular;
+};
