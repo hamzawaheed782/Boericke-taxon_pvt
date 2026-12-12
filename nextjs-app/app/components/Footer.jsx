@@ -12,7 +12,16 @@ export default function Footer() {
         <div>
           <h3>Addresses</h3>
           {company.addresses.map((a) => (
-            <p key={a.city}><b>{a.city}</b><br />{a.lines.join(' ')}</p>
+            <p key={a.city}>
+              <a
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.city}, ${a.lines.join(' ')}`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open ${a.city} address in Google Maps`}
+              >
+                <b>{a.city}</b><br />{a.lines.join(' ')}
+              </a>
+            </p>
           ))}
         </div>
         <div className="footer-products">
