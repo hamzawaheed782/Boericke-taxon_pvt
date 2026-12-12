@@ -103,5 +103,6 @@ export const nav = [
   { href: '/about/', label: 'About Us' },
   { href: '/products/', label: 'Our Products', children: categories },
   { href: '/homoeopathy/', label: 'About Homoeopathy' },
+  { href: '/blog/', label: 'Blog' },
   { href: '/contact/', label: 'Contact Us' },
 ];

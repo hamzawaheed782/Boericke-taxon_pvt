@@ -27,7 +27,17 @@ export default function Header() {
           <ul>
             {nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className={path === item.href ? 'active' : ''} onClick={() => setOpen(false)}>
+                <Link
+                  href={item.href}
+                  className={
+                    path === item.href
+                    || path === item.href.replace(/\/$/, '')
+                    || (item.href !== '/' && path.startsWith(item.href))
+                      ? 'active'
+                      : ''
+                  }
+                  onClick={() => setOpen(false)}
+                >
                   {item.label}{item.children && ' ▾'}
                 </Link>
                 {item.children && (

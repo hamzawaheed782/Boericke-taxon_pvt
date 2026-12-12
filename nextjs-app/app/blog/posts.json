@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "welcome-to-our-blog",
+    "title": "Welcome to the Boericke & Taxon Labs Blog",
+    "date": "2026-12-12",
+    "excerpt": "Company announcements, catalogue updates, and general information from Boericke & Taxon Labs.",
+    "image": "/blog/company-updates.svg",
+    "imageAlt": "Green and purple illustration representing company updates",
+    "paragraphs": [
+      "Welcome to our blog. This space is for company announcements, catalogue updates, and general information from Boericke & Taxon Labs.",
+      "Explore the product range from the Our Products menu, or contact us if you have a question about the information on this website.",
+      "Information on this website is for general awareness and is not medical advice. Consult a qualified practitioner before using any medicine, and read the product label."
+    ]
+  },
+  {
+    "slug": "exploring-our-product-catalogue",
+    "title": "Exploring Our Product Catalogue",
+    "date": "2026-12-12",
+    "excerpt": "A quick guide to browsing the product categories and catalogue on our website.",
+    "image": "/blog/product-catalogue.svg",
+    "imageAlt": "Illustration of a catalogue with green and purple pages",
+    "paragraphs": [
+      "The Our Products section groups the catalogue into categories, making it easier to browse the range available on this website.",
+      "Open a category to see its listed products and catalogue details. For questions about a product, please use the Contact Us page.",
+      "Product information is provided for general awareness. Always read the product label and consult a qualified practitioner before using any medicine."
+    ]
+  }
+]
