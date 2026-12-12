@@ -33,7 +33,6 @@ export default function Products() {
                   <img src={`/catalog/${item.page}.jpg`} alt={item.name} />
                 </a>
                 <div className="catalog-details">
-                  
                   <h3>{item.name}</h3>
                   {item.ailment ? (
                     <div className="catalog-info">

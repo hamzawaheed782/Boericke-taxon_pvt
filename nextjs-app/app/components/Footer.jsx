@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { company, categories, nav } from '../data';
+import { company, categories } from '../data';
 
 export default function Footer() {
   return (

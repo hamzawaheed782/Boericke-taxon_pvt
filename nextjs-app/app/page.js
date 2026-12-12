@@ -14,7 +14,7 @@ export default function Home() {
         <div className="grid cardgrid">
           {categories.map((c) => (
             <Link href={`/products/#${c.slug}`} className="card" key={c.slug}>
-              <Slot name={`category-${c.slug}`} alt={c.name} />
+              <Slot name={`category-${c.slug}`} alt={c.name}/>
               <h3>{c.name}</h3>
             </Link>
           ))}

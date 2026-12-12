@@ -1,15 +1,17 @@
-import { notFound } from 'next/navigation';
 import PageTitle from '../components/PageTitle';
-import BlogEditor from './BlogEditor';
-import { posts } from '../blog/posts';
+import AdminLandingActions from './AdminLandingActions';
+
+export const metadata = { title: 'Admin', robots: { index: false, follow: false } };
+export const dynamic = 'force-dynamic';
 
 export default function AdminPage() {
-  if (process.env.NODE_ENV === 'production') notFound();
-
   return (
     <>
-      <PageTitle>Local Blog Editor</PageTitle>
-      <BlogEditor initialPosts={posts} />
+      <PageTitle>Admin</PageTitle>
+      <div className="wrap section admin-editor">
+        <p>Choose an admin tool or review recent authentication activity.</p>
+        <AdminLandingActions />
+      </div>
     </>
   );
 }

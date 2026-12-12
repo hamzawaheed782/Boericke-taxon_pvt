@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { useState } from 'react';
 import { clearLocalBlogPosts, saveLocalBlogPosts, useLocalBlogPosts } from '../blog/localPosts';
-const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+import { isValidDate, slugPattern } from '../blog/postUtils';
 const imageTypes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 
 function safeImageName(name) {
@@ -27,28 +27,6 @@ function slugify(value) {
     .trim()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
-}
-
-function isValidDate(value) {
-  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-  const parsed = new Date(`${value}T00:00:00Z`);
-  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
-}
-
-function blankForm() {
-  return {
-    title: '',
-    slug: '',
-    date: today(),
-    excerpt: '',
-    image: '/blog/',
-    imageAlt: '',
-    paragraphs: '',
-  };
-}
-
-function formFromPost(post) {
-  return { ...post, paragraphs: post.paragraphs.join('\n\n') };
 }
 
 export default function BlogEditor({ initialPosts }) {
@@ -76,7 +54,15 @@ export default function BlogEditor({ initialPosts }) {
 
   function startNewPost() {
     setEditingSlug(null);
-    setForm(blankForm());
+    setForm({
+      title: '',
+      slug: '',
+      date: today(),
+      excerpt: '',
+      image: '/blog/',
+      imageAlt: '',
+      paragraphs: '',
+    });
     clearImageSelection();
     setNotice('');
     setError('');
@@ -84,7 +70,7 @@ export default function BlogEditor({ initialPosts }) {
 
   function startEditing(post) {
     setEditingSlug(post.slug);
-    setForm(formFromPost(post));
+    setForm({ ...post, paragraphs: post.paragraphs.join('\n\n') });
     clearImageSelection();
     setNotice('');
     setError('');

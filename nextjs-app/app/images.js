@@ -5,10 +5,15 @@ import path from 'node:path';
 const dir = path.join(process.cwd(), 'public', 'templates');
 const isImage = /\.(png|jpe?g|webp|avif|svg)$/i;
 
-const files = () =>
-  fs.existsSync(dir)
+let cachedFiles;
+
+const files = () => {
+  if (cachedFiles) return cachedFiles;
+  cachedFiles = fs.existsSync(dir)
     ? fs.readdirSync(dir).filter((f) => isImage.test(f)).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
     : [];
+  return cachedFiles;
+};
 
 const url = (f) => `/templates/${encodeURIComponent(f)}`;
 

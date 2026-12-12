@@ -1,11 +1,11 @@
 'use client';
 
 import { useMemo, useSyncExternalStore } from 'react';
+import { isValidDate, slugPattern } from './postUtils';
 
 const STORAGE_KEY = 'boericke-blog-editor-posts';
 const STORAGE_EVENT = 'boericke-blog-editor-update';
 const STORAGE_READ_ERROR = '__boericke_blog_storage_read_error__';
-const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 function getSavedPostsSnapshot() {
   if (process.env.NODE_ENV !== 'development') return null;
@@ -24,12 +24,6 @@ function subscribeToSavedPosts(callback) {
     window.removeEventListener('storage', callback);
     window.removeEventListener(STORAGE_EVENT, callback);
   };
-}
-
-function isValidDate(value) {
-  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-  const parsed = new Date(`${value}T00:00:00Z`);
-  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
 }
 
 function isValidPost(post) {

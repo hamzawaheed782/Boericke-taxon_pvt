@@ -32,8 +32,6 @@ export const categories = [
 
 // Sheets from the printed catalogue (texon_homyopathic). Page matches the file name.
 export const catalogue = [
-  { page: 'COVER', name: 'Cover' },
-  { page: 'INDEX', name: 'Therapeutic index' },
   { page: 1, name: 'Acidin Syrup', ailment: 'Antacid and anti-flatulent', composition: 'Alumina 1X, Belladonna, Carica Papaya, Colocynth, Lycopodium, Nux Vomica, syrup base and flavouring agents.' },
   { page: 2, name: 'Acidin Tablets', ailment: 'Suppresses the secretion of acid' },
   { page: 3, name: 'Alfalfa Tonic', ailment: 'General tonic for the family' },
