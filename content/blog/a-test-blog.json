@@ -1,0 +1,8 @@
+{
+  "title": "a test blog",
+  "date": "2026-12-14",
+  "excerpt": "this is a test blog just for testing.",
+  "image": "/blog/a-test-blog/image.jpg",
+  "imageAlt": "test image",
+  "body": "this peragraf is a test peragraph."
+}
