@@ -2,20 +2,11 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { formatPostDate } from './posts';
-import { useLocalBlogPosts } from './localPosts';
+import { formatPostDate } from './postUtils';
 
-export default function BlogPostsGrid({ initialPosts }) {
-  const { posts, hasLocalChanges, error } = useLocalBlogPosts(initialPosts);
-
+export default function BlogPostsGrid({ posts }) {
   return (
     <>
-      {hasLocalChanges && (
-        <p className="blog-preview-note">
-          Showing local browser edits. Download <code>posts.json</code> from the local editor and redeploy to publish them.
-        </p>
-      )}
-      {error && <p className="blog-preview-error" role="alert">{error}</p>}
       {posts.length === 0 ? <p>No blog posts are available yet.</p> : (
         <div className="blog-grid">
           {posts.map((post, index) => (

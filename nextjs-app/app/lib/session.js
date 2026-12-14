@@ -1,8 +1,13 @@
-import { SignJWT, jwtVerify } from 'jose';
+import { cookies } from 'next/headers';
 
-const ABSOLUTE_TTL_SECONDS = 8 * 60 * 60;
-const IDLE_TTL_SECONDS = 30 * 60;
-const SLIDE_AFTER_SECONDS = 5 * 60;
+// The session is a signed cookie: "<expiry>.<signature>".
+// The signature is an HMAC of the expiry, keyed with ADMIN_PASSWORD_HASH,
+// so the only secret needed in the env file is the password hash itself.
+// Changing the password (a new hash) logs everyone out.
+
+export const SESSION_SECONDS = 24 * 60 * 60; // one day
+
+const encoder = new TextEncoder();
 
 export function getSessionCookieName() {
   return process.env.NODE_ENV === 'production' ? '__Host-admin_session' : 'admin_session';
@@ -12,53 +17,43 @@ export function getSessionCookieOptions() {
   return {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
-    sameSite: 'strict',
+    // "lax" (not "strict") so the GitHub sign-in redirect used by Keystatic still carries the cookie.
+    sameSite: 'lax',
     path: '/',
   };
 }
 
-function secretBytes() {
-  const secret = process.env.SESSION_SECRET;
-  if (!secret || secret.length < 32) return null;
-  return new TextEncoder().encode(secret);
+async function sign(value) {
+  const key = await crypto.subtle.importKey(
+    'raw',
+    encoder.encode(process.env.ADMIN_PASSWORD_HASH),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign'],
+  );
+  const signature = await crypto.subtle.sign('HMAC', key, encoder.encode(value));
+  return Array.from(new Uint8Array(signature), (byte) => byte.toString(16).padStart(2, '0')).join('');
 }
 
-export async function createSession(adminEmailHash) {
-  const secret = secretBytes();
-  if (!secret) throw new Error('SESSION_SECRET is missing or too short');
-  const now = Math.floor(Date.now() / 1000);
-  return new SignJWT({ sub: adminEmailHash || 'admin', lat: now })
-    .setProtectedHeader({ alg: 'HS256' })
-    .setIssuedAt(now)
-    .setExpirationTime(now + ABSOLUTE_TTL_SECONDS)
-    .sign(secret);
+export async function createSession() {
+  const expires = Math.floor(Date.now() / 1000) + SESSION_SECONDS;
+  return `${expires}.${await sign(String(expires))}`;
 }
 
 export async function verifySession(token) {
-  const secret = secretBytes();
-  if (!token || !secret) return null;
-  try {
-    const { payload } = await jwtVerify(token, secret, { algorithms: ['HS256'] });
-    const now = Math.floor(Date.now() / 1000);
-    if (!payload.exp || !payload.iat || !payload.lat) return null;
-    if (now - payload.lat > IDLE_TTL_SECONDS) return null;
-    return {
-      payload,
-      shouldRefresh: now - payload.lat > SLIDE_AFTER_SECONDS,
-      now,
-    };
-  } catch {
-    return null;
-  }
+  if (!token || !process.env.ADMIN_PASSWORD_HASH) return false;
+  const [expires, signature] = token.split('.');
+  if (!/^\d+$/.test(expires || '') || !signature) return false;
+  if (Number(expires) < Math.floor(Date.now() / 1000)) return false;
+
+  const expected = await sign(expires);
+  if (expected.length !== signature.length) return false;
+  let diff = 0;
+  for (let i = 0; i < expected.length; i += 1) diff |= expected.charCodeAt(i) ^ signature.charCodeAt(i);
+  return diff === 0;
 }
 
-export async function refreshSession(payload) {
-  const secret = secretBytes();
-  if (!secret || !payload.exp) throw new Error('Cannot refresh session');
-  const now = Math.floor(Date.now() / 1000);
-  return new SignJWT({ sub: payload.sub || 'admin', lat: now })
-    .setProtectedHeader({ alg: 'HS256' })
-    .setIssuedAt(payload.iat)
-    .setExpirationTime(payload.exp)
-    .sign(secret);
+export async function isAdmin() {
+  const cookieStore = await cookies();
+  return verifySession(cookieStore.get(getSessionCookieName())?.value);
 }

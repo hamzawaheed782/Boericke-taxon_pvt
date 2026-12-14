@@ -1,4 +1,4 @@
-import PageTitle from '../components/PageTitle';
+import PageTitle from '../../components/PageTitle';
 import AdminLandingActions from './AdminLandingActions';
 
 export const metadata = { title: 'Admin', robots: { index: false, follow: false } };
@@ -9,7 +9,7 @@ export default function AdminPage() {
     <>
       <PageTitle>Admin</PageTitle>
       <div className="wrap section admin-editor">
-        <p>Choose an admin tool or review recent authentication activity.</p>
+        <p>You are signed in. Use the editor to create, edit or delete blog posts.</p>
         <AdminLandingActions />
       </div>
     </>

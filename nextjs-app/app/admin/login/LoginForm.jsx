@@ -3,7 +3,6 @@
 import { useState } from 'react';
 
 export default function LoginForm({ nextPath }) {
-  const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
@@ -17,16 +16,16 @@ export default function LoginForm({ nextPath }) {
       const response = await fetch('/api/admin/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, password }),
+        body: JSON.stringify({ password }),
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) {
-        setError(data.error || 'Invalid email or password');
+        setError(data.error || 'Incorrect password');
         return;
       }
       window.location.assign(nextPath || '/admin');
     } catch {
-      setError('Invalid email or password');
+      setError('Could not sign in. Please try again.');
     } finally {
       setPassword('');
       setLoading(false);
@@ -37,11 +36,8 @@ export default function LoginForm({ nextPath }) {
     <form className="admin-form" onSubmit={submit}>
       {error ? <p className="admin-message admin-error" role="alert">{error}</p> : null}
       <div className="admin-form-grid">
-        <label className="admin-field">Email
-          <input type="email" name="email" autoComplete="username" maxLength={254} value={email} onChange={(e) => setEmail(e.target.value)} required />
-        </label>
-        <label className="admin-field">Password
-          <input type={showPassword ? 'text' : 'password'} name="password" autoComplete="current-password" maxLength={200} value={password} onChange={(e) => setPassword(e.target.value)} required />
+        <label className="admin-field admin-field-wide">Password
+          <input type={showPassword ? 'text' : 'password'} name="password" autoComplete="current-password" maxLength={200} value={password} onChange={(e) => setPassword(e.target.value)} required autoFocus />
         </label>
       </div>
       <div className="admin-toolbar">

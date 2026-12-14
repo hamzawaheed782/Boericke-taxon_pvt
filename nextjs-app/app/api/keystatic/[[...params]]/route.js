@@ -1,25 +1,17 @@
-import { cookies } from 'next/headers';
 import { NextResponse } from 'next/server';
-import { getSessionCookieName, verifySession } from '../../../lib/session';
+import { makeRouteHandler } from '@keystatic/next/route-handler';
+import config from '../../../../keystatic.config';
+import { isAdmin } from '../../../lib/session';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-async function protectedRequest() {
-  const cookieStore = await cookies();
-  const token = cookieStore.get(getSessionCookieName())?.value;
-  if (!(await verifySession(token))) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  return null;
+const handler = makeRouteHandler({ config });
+
+async function guarded(method, request, context) {
+  if (!(await isAdmin())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  return handler[method](request, context);
 }
 
-export async function GET() {
-  const denied = await protectedRequest();
-  if (denied) return denied;
-  return NextResponse.json({ error: 'Keystatic API is not configured' }, { status: 404 });
-}
-
-export async function POST() {
-  const denied = await protectedRequest();
-  if (denied) return denied;
-  return NextResponse.json({ error: 'Keystatic API is not configured' }, { status: 404 });
-}
+export const GET = (request, context) => guarded('GET', request, context);
+export const POST = (request, context) => guarded('POST', request, context);

@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 
 export default function AdminLandingActions() {
@@ -13,8 +12,8 @@ export default function AdminLandingActions() {
 
   return (
     <div className="admin-toolbar">
-      <Link className="admin-button" href="/keystatic">Content Editor</Link>
-      <Link className="admin-button admin-button-secondary" href="/admin/activity">Activity Log</Link>
+      {/* Plain <a>: the Keystatic editor is its own app, not a normal site page. */}
+      <a className="admin-button" href="/keystatic">Edit blog posts</a>
       <button type="button" className="admin-button admin-button-danger" onClick={logout}>Log out</button>
     </div>
   );

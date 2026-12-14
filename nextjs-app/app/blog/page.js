@@ -1,6 +1,6 @@
 import PageTitle from '../components/PageTitle';
 import BlogPostsGrid from './BlogPostsGrid';
-import { posts } from './posts';
+import { getPosts } from './posts';
 
 export const metadata = {
   title: 'Blog',
@@ -15,7 +15,7 @@ export default function BlogPage() {
         <p className="blog-intro">
           Company announcements, catalogue updates, and general information from Boericke &amp; Taxon Labs.
         </p>
-        <BlogPostsGrid initialPosts={posts} />
+        <BlogPostsGrid posts={getPosts()} />
       </section>
     </>
   );

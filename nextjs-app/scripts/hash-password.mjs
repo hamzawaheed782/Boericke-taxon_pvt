@@ -1,48 +1,38 @@
-import crypto from 'node:crypto';
-import bcrypt from 'bcryptjs';
+// Usage: node scripts/hash-password.mjs
+// Asks for a password (hidden) and prints the line to paste into your env file.
+import { randomBytes, scrypt } from 'node:crypto';
+import { Writable } from 'node:stream';
+import readline from 'node:readline';
 
-if (process.argv.includes('--session-secret')) {
-  console.log(`SESSION_SECRET=${crypto.randomBytes(48).toString('base64')}`);
-  process.exit(0);
-}
-
-const stdin = process.stdin;
-const stdout = process.stdout;
-if (!stdin.isTTY) {
-  console.error('Run this script interactively from a terminal.');
-  process.exit(1);
-}
-
-stdout.write('Password (input hidden): ');
-stdin.setRawMode(true);
-stdin.resume();
-stdin.setEncoding('utf8');
-let password = '';
-
-function finish() {
-  stdin.setRawMode(false);
-  stdin.pause();
-  stdout.write('\n');
-  if (!password) {
-    console.error('Password cannot be empty.');
-    process.exit(1);
-  }
-  bcrypt.hash(password, 12).then((hash) => {
-    console.log(`ADMIN_PASSWORD_HASH_B64=${Buffer.from(hash, 'utf8').toString('base64')}`);
-    console.log('Random SESSION_SECRET (48 bytes):');
-    console.log(`SESSION_SECRET=${crypto.randomBytes(48).toString('base64')}`);
-  }).catch((error) => {
-    console.error(error instanceof Error ? error.message : 'Could not hash password');
-    process.exit(1);
+function askHidden(question) {
+  return new Promise((resolve) => {
+    let muted = false;
+    const output = new Writable({
+      write(chunk, encoding, callback) {
+        if (!muted) process.stdout.write(chunk, encoding);
+        callback();
+      },
+    });
+    const rl = readline.createInterface({ input: process.stdin, output, terminal: true });
+    rl.question(question, (answer) => {
+      rl.close();
+      process.stdout.write('\n');
+      resolve(answer);
+    });
+    muted = true;
+    process.stdout.write(question);
   });
 }
 
-stdin.on('data', (key) => {
-  if (key === '\r' || key === '\n') return finish();
-  if (key === '\u0003') process.exit(130);
-  if (key === '\u007f' || key === '\b') {
-    password = password.slice(0, -1);
-  } else if (!key.includes('\u001b')) {
-    password += key;
-  }
+const password = await askHidden('New admin password: ');
+if (password.length < 8) {
+  console.error('Use at least 8 characters.');
+  process.exit(1);
+}
+
+const salt = randomBytes(16);
+scrypt(password, salt, 64, (error, key) => {
+  if (error) throw error;
+  console.log('\nAdd this line to .env.local (and to your hosting environment variables):\n');
+  console.log(`ADMIN_PASSWORD_HASH=${salt.toString('hex')}:${key.toString('hex')}`);
 });
