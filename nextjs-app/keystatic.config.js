@@ -14,7 +14,7 @@ export default config({
     posts: collection({
       label: 'Blog posts',
       slugField: 'title',
-      path: 'content/blog/*',
+      path: 'nextjs-app/content/blog/*',
       format: 'json',
       schema: {
         title: fields.slug({ name: { label: 'Title' } }),
@@ -22,7 +22,7 @@ export default config({
         excerpt: fields.text({ label: 'Short summary', multiline: true, validation: { isRequired: true } }),
         image: fields.image({
           label: 'Image',
-          directory: 'public/blog',
+          directory: 'nextjs-app/public/blog',
           publicPath: '/blog/',
           validation: { isRequired: true },
         }),
