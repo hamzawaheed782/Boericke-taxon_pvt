@@ -13,6 +13,8 @@ export default function Header() {
       <div className="topbar">
         <div className="wrap">
           <span>{company.tagline}</span>
+          <span>Recognised under Ministry of AYUSH</span>
+          <span>Pan India Delivery</span>
         </div>
       </div>
       <div className="wrap mainbar">
