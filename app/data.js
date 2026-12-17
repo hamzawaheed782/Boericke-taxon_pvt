@@ -20,17 +20,7 @@ export const company = {
   directors: ['Amit Kumar Dixit', 'Pramod Kumar Singh', 'Vijaya Laxmi', 'Amena Khatoon'],
 };
 
-// CONFIRM these match what the company actually offers before publishing.
-export const categories = [
-  { slug: 'dilutions', name: 'Dilutions', text: 'Homoeopathic preparations in a range of potencies.' },
-  { slug: 'biochemics', name: 'Drops', text: 'Liquid dilutions.' },
-  { slug: 'mother-tinctures', name: 'Mother Tinctures', text: 'Base extracts from which potencies are prepared.' },
-  { slug: 'syrup', name: 'Syrups & Tonics', text: 'Liquid formulations.' },
-  { slug: 'tablets', name: 'Tablets', text: 'Tablet formulations.' },
-  { slug: 'ointments', name: 'Oils & Lotion', text: 'Preparations for external use.' },
-];
-
-// Sheets from the printed catalogue (texon_homyopathic). Page matches the file name.
+// Sheets from the printed catalogue
 export const catalogue = [
   { page: 1, name: 'Acidin Syrup', ailment: 'Antacid and anti-flatulent', composition: 'Alumina 1X, Belladonna, Carica Papaya, Colocynth, Lycopodium, Nux Vomica, syrup base and flavouring agents.' },
   { page: 2, name: 'Acidin Tablets', ailment: 'Suppresses the secretion of acid' },
@@ -99,7 +89,7 @@ export const catalogue = [
 export const nav = [
   { href: '/', label: 'Home' },
   { href: '/about/', label: 'About Us' },
-  { href: '/products/', label: 'Our Products', children: categories },
+  { href: '/products/', label: 'Our Products' },
   { href: '/homoeopathy/', label: 'About Homoeopathy' },
   { href: '/blog/', label: 'Blog' },
   { href: '/contact/', label: 'Contact Us' },

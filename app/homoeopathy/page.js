@@ -1,6 +1,5 @@
 import Slot from '../components/Slot';
 import Link from 'next/link';
-import { categories } from '../data';
 
 export const metadata = { title: 'About Homoeopathy' };
 
@@ -51,7 +50,12 @@ export default function Homoeopathy() {
             <p>Our catalogue includes a range of forms. Always follow the product label and qualified practitioner guidance.</p>
           </div>
           <div className="dosage-grid">
-            {categories.map((category) => (
+            {[
+              { slug: 'tablet', name: 'Tablets', text: 'Easy to administer and dose.' },
+              { slug: 'liquid', name: 'Liquid', text: 'For those who prefer a non-solid form.' },
+              { slug: 'granule', name: 'Granules', text: 'Small, sweet pellets that dissolve in the mouth.' },
+              { slug: 'ointment', name: 'Ointments', text: 'For external application on the skin.' },
+            ].map((category) => (
               <article className="dosage-card" key={category.slug}>
                 <span className="dosage-mark" aria-hidden="true">✦</span>
                 <h3>{category.name}</h3>

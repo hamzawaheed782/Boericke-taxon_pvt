@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import PageTitle from '../components/PageTitle';
-import Slot from '../components/Slot';
-import { catalogue, categories, company } from '../data';
+import { catalogue, company } from '../data';
 import { getProductById } from './productData';
 
 export const metadata = { title: 'Our Products' };
@@ -16,25 +15,6 @@ export default function Products() {
         <div className="wrap catalog-intro">
           <nav aria-label="Breadcrumb" className="breadcrumbs"><Link href="/">Home</Link><span aria-hidden="true">›</span><span>Our Products</span></nav>
           <p>Explore our range of homoeopathic products by form, then browse the available catalogue sheets.</p>
-        </div>
-      </section>
-      <section className="wrap section product-categories-section" aria-label="Product categories">
-        <div className="section-heading">
-          <span className="eyebrow">Browse by format</span>
-          <h2>Product Categories</h2>
-        </div>
-        <div className="product-category-grid">
-          {categories.map((c) => (
-            <article id={c.slug} key={c.slug} className="product-category-card">
-              <div className="product-category-art"><Slot name={`category-${c.slug}`} alt={c.name} /></div>
-              <div className="product-category-copy">
-                <span className="category-icon" aria-hidden="true">✦</span>
-                <h3>{c.name}</h3>
-                <p>{c.text}</p>
-                <a className="text-link" href={`mailto:${company.email}?subject=${encodeURIComponent('Product enquiry: ' + c.name)}`}>Enquire <span aria-hidden="true">→</span></a>
-              </div>
-            </article>
-          ))}
         </div>
       </section>
       <section className="tint catalogue-section">
