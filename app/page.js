@@ -33,6 +33,10 @@ const faqs = [
   ['Are B.T. Labs remedies recognised under AYUSH?', 'Yes. Homoeopathy is officially recognised in India under the Ministry of AYUSH, and Boericke & Taxon Labs follows strict quality and batch-testing standards.'],
   ['How do I choose between Drops, Dilutions, and Syrups?', 'Specialty drops and syrups target specific everyday concerns, while classical dilutions and mother tinctures are selected by potency. Consult a qualified practitioner for personalised guidance.'],
   ['Do you ship across India?', 'Yes, Boericke & Taxon Labs supports Pan India delivery from our Uttar Pradesh distribution centres in Kanpur and Mau.'],
+  ['Is homoeopathy a very slow form of treatment?', 'Not necessarily. Treatment duration varies depending on the condition, its severity, and individual health factors. However, there is no reliable scientific evidence that homoeopathic remedies are effective for treating health conditions. Always seek appropriate medical care and avoid delaying proven treatments.'],
+  ['Are B.T. Labs remedies safe for children and pregnant women?', 'Yes, Boericke & Taxon Labs remedies are formulated to be safe for children and pregnant women. However, consult a qualified practitioner before use.'],
+  ['Are homoeopathic remedies just sugar pills??', 'Not all homoeopathic remedies are sugar pills. They may come in the form of small sugar-based pellets, liquid drops, or tablets. However, many are diluted to the point where little or none of the original ingredient remains. Our remedies are formulated to be safe for pets. However, consult a qualified veterinarian before use.'],
+  ['Do homoeopathic medicines have side effects?', 'Side effects are possible, depending on the ingredients and formulation. Always check product information and seek professional advice.'],
 ];
 
 export default function Home() {
@@ -115,7 +119,7 @@ export default function Home() {
               ['/templates/digestive-care-herbs.png', 'Stomach Care', 'Acidin Syrup', 'Stomach & Digestive Balance', 'Gentle homoeopathic support for acidity, indigestion, and everyday gastric comfort.'],
               ['/templates/lungs-care-botanical.png', 'Lungs Care', 'Cofdin Cough Syrup', 'Lungs & Respiratory Relief', 'Classical dilutions and drops formulated to soothe seasonal cough, congestion, and clear breathing.'],
               ['/templates/heart-blood-berries.png', 'Heart & Blood', 'Beepeedin Drops', 'Heart & Blood Pressure Support', 'Targeted circulatory drops crafted to help maintain steady blood pressure and daily vitality.'],
-              ['/templates/category-ointments.png', 'Joints & Mobility', 'Pain Killer Oil', 'Joint & Muscle Comfort', 'External herbal-homoeopathic oil blend for soothing stiff joints, backaches, and muscle strain.'],
+              ['/templates/joint-muscle-herbs-v2.png', 'Joints & Mobility', 'Pain Killer Oil', 'Joint & Muscle Comfort', 'External herbal-homoeopathic oil blend for soothing stiff joints, backaches, and muscle strain.'],
             ].map(([image, category, product, title, text]) => (
               <article className="reference-care-card" key={title}><div className="reference-care-image"><Image src={image} alt="" width={720} height={420} /></div><div className="reference-care-copy"><div className="reference-care-meta"><span>{category}</span><span>{product}</span></div><h3>{title}</h3><p>{text}</p><Link href="/products/">Order {product} <span aria-hidden="true">›</span></Link></div></article>
             ))}
