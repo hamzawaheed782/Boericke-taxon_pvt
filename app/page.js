@@ -112,9 +112,9 @@ export default function Home() {
           <div className="reference-section-heading"><h2>Targeted Health Care</h2><p>Dedicated homoeopathic care guides for everyday organ and system wellness.</p></div>
           <div className="reference-care-grid">
             {[
-              ['/templates/category-syrup.jpg', 'Stomach Care', 'Acidin Syrup', 'Stomach & Digestive Balance', 'Gentle homoeopathic support for acidity, indigestion, and everyday gastric comfort.'],
-              ['/templates/category-drops-syrups.png', 'Lungs Care', 'Cofdin Cough Syrup', 'Lungs & Respiratory Relief', 'Classical dilutions and drops formulated to soothe seasonal cough, congestion, and clear breathing.'],
-              ['/templates/category-dilutions.png', 'Heart & Blood', 'Beepeedin Drops', 'Heart & Blood Pressure Support', 'Targeted circulatory drops crafted to help maintain steady blood pressure and daily vitality.'],
+              ['/templates/digestive-care-herbs.png', 'Stomach Care', 'Acidin Syrup', 'Stomach & Digestive Balance', 'Gentle homoeopathic support for acidity, indigestion, and everyday gastric comfort.'],
+              ['/templates/lungs-care-botanical.png', 'Lungs Care', 'Cofdin Cough Syrup', 'Lungs & Respiratory Relief', 'Classical dilutions and drops formulated to soothe seasonal cough, congestion, and clear breathing.'],
+              ['/templates/heart-blood-berries.png', 'Heart & Blood', 'Beepeedin Drops', 'Heart & Blood Pressure Support', 'Targeted circulatory drops crafted to help maintain steady blood pressure and daily vitality.'],
               ['/templates/category-ointments.png', 'Joints & Mobility', 'Pain Killer Oil', 'Joint & Muscle Comfort', 'External herbal-homoeopathic oil blend for soothing stiff joints, backaches, and muscle strain.'],
             ].map(([image, category, product, title, text]) => (
               <article className="reference-care-card" key={title}><div className="reference-care-image"><Image src={image} alt="" width={720} height={420} /></div><div className="reference-care-copy"><div className="reference-care-meta"><span>{category}</span><span>{product}</span></div><h3>{title}</h3><p>{text}</p><Link href="/products/">Order {product} <span aria-hidden="true">›</span></Link></div></article>

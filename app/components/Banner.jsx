@@ -9,16 +9,23 @@ export default function Banner({ images }) {
     {
       badge: 'Boericke & Taxon Labs',
       title: 'Care Rooted in Homoeopathy',
-      text: 'Trusted daily support with Bepeedin Drops & classical formulations crafted for everyday health and wellbeing.',
-      image: '/catalog/6.jpg',
-      alt: 'Beepeedin Drops homoeopathic formulation',
+      text: 'Trusted daily support with Acidin Syrup & classical formulations crafted for everyday health and wellbeing.',
+      image: '/templates/banner-acidin.png',
+      alt: 'Acidin syrup bottle and carton',
     },
     {
       badge: 'Classical & Specialty Care',
       title: 'Natural Care, Made with Precision',
       text: 'Explore dilutions, mother tinctures, drops, tonics, tablets and oils made for everyday wellbeing.',
-      image: '/catalog/41.jpg',
-      alt: 'Boericke and Taxon Labs pain care products',
+      image: '/templates/banner-product-range.png',
+      alt: 'Boericke and Taxon Labs product range',
+    },
+    {
+      badge: 'Boericke & Taxon Labs',
+      title: 'Care Rooted in Homoeopathy',
+      text: 'Trusted daily support with Bepeedin Drops & classical formulations crafted for everyday health and wellbeing.',
+      image: '/templates/banner-bepeedin.png',
+      alt: 'Bepeedin Drops bottle and carton',
     },
   ];
 
@@ -41,7 +48,7 @@ export default function Banner({ images }) {
       <div className="reference-banner-shell">
         <div className="reference-banner-track" style={{ transform: `translateX(-${i * 100}%)` }}>
           {slides.map((slide, n) => (
-            <article className="reference-banner-slide" key={slide.title} aria-label={`${n + 1} of ${slides.length}`}>
+            <article className="reference-banner-slide" key={slide.image} aria-label={`${n + 1} of ${slides.length}`}>
               <div className="reference-banner-copy">
                 <span className="reference-banner-badge">{slide.badge}</span>
                 <h1>{slide.title}</h1>
@@ -61,7 +68,7 @@ export default function Banner({ images }) {
         <button className="reference-banner-arrow reference-banner-next" type="button" onClick={() => go(i + 1)} aria-label="Next hero slide">›</button>
         <div className="reference-banner-dots" aria-label="Choose slide">
           {slides.map((slide, n) => (
-            <button type="button" key={slide.title} className={n === i ? 'active' : ''} onClick={() => go(n)} aria-label={`Go to slide ${n + 1}`} />
+            <button type="button" key={slide.image} className={n === i ? 'active' : ''} onClick={() => go(n)} aria-label={`Go to slide ${n + 1}`} />
           ))}
         </div>
       </div>
