@@ -1,0 +1,490 @@
+﻿[
+    {
+        "template num":  "01",
+        "composition":  "Alumina 1X 1000 mg., Belladonna Ã˜ 0.10 ml., Carica Papaya Ã˜ 0.10 ml., Colocynth Ã˜ 0.10 ml., Lycopodium Ã˜ 0.50 ml., Nux Vom. Ã˜ 0.05 ml., Colour Caramel Q.S., Flavour Q.S., Alcohol content 5% v/v.",
+        "uses":  "Antacid and Anti-flatulent. Fast-acting soothing relief from hyperacidity, sour stomach, pain due to acidity, flatulence, indigestion, constipation, acid eructations, and stomach pain.",
+        "dosage":  "Children: 1 teaspoonful thrice a day after meals. Adults: 2 teaspoonful thrice a day after meals or as directed by the physician.",
+        "quantity":  "100 ml., 200 ml., 450 ml.",
+        "catagory":  "gastro"
+    },
+    {
+        "template num":  "02",
+        "composition":  "Each tablet contains equal proportions of: Robinia pseudocudo HPI 2X, Capsicum Ann HPI 3X, Phosphorus HPI 5X, Natrum Phos HPI 2X, Excipients Q.S.",
+        "uses":  "Suppresses the secretion of acid. Relieves flatulent colic, dyspepsia, hyperacidity, heartburn, sour eructations, gastralgia, chronic gastritis, indigestion, gas, and constipation due to irregular diet and weak peristalsis.",
+        "dosage":  "Adults: 2 Tablets 1-3 hourly as per severity of the ailment. Children: 1 Tablet 1-3 hourly or as directed by the physician.",
+        "quantity":  "25 gm",
+        "catagory":  "gastro"
+    },
+    {
+        "template num":  "03",
+        "composition":  "Alfalfa Ã˜ 1.00% v/v, Cinchona Off. Ã˜ 0.25% v/v, Avena Sativa Ã˜ 5.00% v/v, Nux Vomica 2X 0.25% v/v, Cinnamomum Ã˜ 0.50% v/v, Hydrastis Can Ã˜ 0.50% v/v, Acid Phos 2X 5.00% v/v, Kali Ars 2X 0.50% v/v, Alcohol 8% v/v, Syrup Q.S. Colour Caramel.",
+        "uses":  "Promotes resistance in physical and biological stressors. Useful in anemia and general debility, tones up appetite, covers debility from prolonged illness and pregnancy, and builds physical strength and vitality.",
+        "dosage":  "Adults: 2 teaspoonful thrice a day. Children: 1 teaspoonful thrice a day half an hour before meals or as directed by the physician.",
+        "quantity":  "100 ml. \u0026 450 ml.",
+        "catagory":  "wellness"
+    },
+    {
+        "template num":  "04",
+        "composition":  "Ammonium Muraticum 6 5.00% H.P.I., Arsenicum Iodatum 6 5.00% H.P.I., Eucalyptus Gicoolus 6 5.00% H.P.I., Natrum Arenicum 6 5.00% H.P.I., Sabadilia 6 5.00% H.P.I., Sanguinanum Nitrcum 6 5.00% H.P.I., Tuecrium Marum V 6 5.00% H.P.I., Allium Cepa 6 5.00% H.P.I., Alcohol Content 40 to 55 % V/V, Excipents Q.S.",
+        "uses":  "For all kinds of allergies (meal and inhalant), itching, and scabies. Treats allergic conditions affecting the mucous membranes of the nose, throat, and lungs due to a weak immune system, including sneezing, watery nasal discharge, bronchial and laryngeal catarrh, cold allergies, and rhinitis.",
+        "dosage":  "Adults: 10-15 drops in half a cup of warm water thrice a day. Children: Half the adult dose or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "respiratory"
+    },
+    {
+        "template num":  "05",
+        "composition":  "Senega Ã˜ 1.00 %, Lobelia Inf. Ã˜ 2.00 %, Grindelia R. Ã˜ 1.00 %, Aralia Rac. Ã˜ 1.00 %, Passiflora Ã˜ 1.00 %, Yerba Santa Ã˜ 1.00 %, Pothos F. Ã˜ 2.00 %, Nat. Sulph D6 1.00 %, Alcohol 10%, Syrupy base Q.S.",
+        "uses":  "For bronchial, asthmatic, and breathing problems. Treats bronchial asthma, asthmatic bronchitis, spasmodic cough, and breathing difficulties. Acts as an effective bronchodilator, helps in bronchopneumonia, opens airways for easier breathing, and expels thick, stringy, and tenacious mucus.",
+        "dosage":  "2 teaspoonful thrice a day or as directed by the physician. In very acute cases, may be repeated once every two hours until desired relief is achieved.",
+        "quantity":  "100 ml.",
+        "catagory":  "respiratory"
+    },
+    {
+        "template num":  "06",
+        "composition":  "Crataegus Oxyacantha 1X 0.40 ml. H.P.I., Rauwolfia Serpentina 1X 0.35 ml. H.P.I., Cactus Grandifloru 1X 0.30 ml. H.P.I., Glonine 6 0.40 ml. H.P.I., Viscum Album 6 0.25 ml. H.P.I., Iodium 6 0.25 ml. H.P.I., Baryta Muriatica 6x 0.50 ml. H.P.I., Alcohol Content 40 to 44 % V/V, Excipients QS",
+        "uses":  "For blood pressure. An effective medicine for hypertension with systolic pressure above 140 or diastolic above 90. Controls fat, prevents narrowing of arteries, and protects the heart against stroke and shock.",
+        "dosage":  "Adults: 10-15 drops in half a cup of warm water thrice a day.",
+        "quantity":  "30 ml.",
+        "catagory":  "heart"
+    },
+    {
+        "template num":  "07",
+        "composition":  "Psoralea corylifolia (Babchi, Bakuchi)",
+        "uses":  "For white patches. Treats skin discolouration in patches, vitiligo, hypopigmented conditions, leucoderma, and psoriasis. For external use only.",
+        "dosage":  "Gently apply on the affected area 3-4 times daily using cotton or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "08",
+        "composition":  "Belladonna Ã˜ 0.10 ml., Bryonia Alb Ã˜ 0.10 ml., Ipecacuanha Ã˜ 0.10 ml., Drosera Rot Ã˜ 0.10 ml., Senega Ã˜ 0.10 ml., Justicia Ad Ã˜ 0.20 ml., Ocimum Sanc Ã˜ 0.10 ml., Mentha Pip Ã˜ 0.10 ml., Ammon Mur. 1X 200 mg., Ephedrinum 1X 100 mg., Syrup Q.S., Colour Caramel Q.S., Flavour Q.S., Alcohol content 11.50% v/v.",
+        "uses":  "Congestion relief, antihistamine, cough suppressant, and nasal decongestant. Relieves dry and productive cough, cold, congestion, chronic bronchitis, asthmatic cough, respiratory congestion, breathlessness, and COPD in cases of pulmonary emphysema.",
+        "dosage":  "Children: 1 teaspoonful thrice a day before meals. Adults: 2 teaspoonful thrice a day before meals or as directed by the physician.",
+        "quantity":  "100 ml.",
+        "catagory":  "respiratory"
+    },
+    {
+        "template num":  "09",
+        "composition":  "Each 5 ml. Contains: Ipecac 3X 0.05 ml, Azadirachta Indica Ã˜ 0.075 ml, Drosera 3X 0.05 ml, Justicia Ã˜ 0.15 ml, Ocimum San Ã˜ 0.075 ml, Antim Tart 3X 0.005 gm, Kali Sulph 3X 0.001 gm, Nat Sulph 6X 0.001 gm, Ferr. Phos 3X 0.001 gm, Mag. Phos 6X 0.001 gm, Kali Mur 3X 0.001 gm, Alcohol 8% v/v, Syrupy base Q.S.",
+        "uses":  "For seasonal cough. Relieves dry and productive cough, wheezing, exhausting, hacking, and irritating cough, cough with vomiting, and cough associated with laryngitis, pharyngitis, and bronchitis. Also useful in acute and chronic smoker\u0027s suffocative cough and pulmonary pneumonia.",
+        "dosage":  "Children: 1 teaspoonful thrice a day. Adults: 2 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "60 ml., 100 ml., 450 ml.",
+        "catagory":  "respiratory"
+    },
+    {
+        "template num":  "10",
+        "composition":  "Not specified (Product: Coughdin Syrup / Drops)",
+        "uses":  "Relief from all types of dry and wet (productive) coughs and throat irritation. Addresses coughs associated with asthma, cold, GERD, sleep apnea, vocal cord dysfunction, allergies, COVID, flu, lung infections, cystic fibrosis, COPD, acute bronchitis, and bronchiectasis. Relaxes airway muscles, reduces mucus viscosity, clears phlegm, and opens throat airways for easier breathing.",
+        "dosage":  "Not specified",
+        "quantity":  "Not specified",
+        "catagory":  "respiratory"
+    },
+    {
+        "template num":  "11",
+        "composition":  "Each ml contains: Ocimum Canum Q 0.20 ml, Ocimum Sanctum Q 0.30 ml, Ocimum Granatum Q 0.10 ml, Justicia Adhatoda Q 0.10 ml, Zingiber Officinale Q 0.10 ml, Syrup 2.50 ml, Caramel Colour 0.02 ml, Purified Water Q.S., Alcohol Content 9.60% v/v",
+        "uses":  "Relief from all types of cough. Effective for acute and chronic cough, catarrhal influenza, irritating and spasmodic cough, cold, sore throat, blocked nose, asthma, smoker\u0027s cough, whooping cough, and tubercular cough. Useful in laryngitis, bronchitis, and tracheitis.",
+        "dosage":  "Adults: 20-30 drops with 10 ml of water 3-4 times a day. Children: 05-15 drops in 5 ml of water 3-4 times a day or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "respiratory"
+    },
+    {
+        "template num":  "12",
+        "composition":  "Each 5 ml. Contains: Aegle Mar. Ã˜ 0.10 ml., Achyranthes A. Ã˜ 0.10 ml., Alstonia S. Ã˜ 0.05 ml., Atista Rad. Ã˜ 0.10 ml., Cynodon Dact. Ã˜ 0.05 ml., Embelia R. Ã˜ 0.05 ml., Hydrastis Can. Ã˜ 0.10 ml., Nux Vom. Ã˜ 0.05 ml., Andrographis Pan. Ã˜ 0.10 ml., Flavour Q.S., Syrup of sugar Q.S., Colour Caramel Q.S., Alcohol content 9.9% v/v",
+        "uses":  "Relieves diarrhoea, dysentery, and vomiting of different origins. Also treats enterocolitis (intestinal inflammation), flatulence, dyspepsia, indigestion, and loss of appetite.",
+        "dosage":  "Adults: 1-2 teaspoonful with water 2 to 3 times a day. Children: Â½-1 teaspoonful with water 2 to 3 times a day or as directed by the physician.",
+        "quantity":  "60 ml.",
+        "catagory":  "gastro"
+    },
+    {
+        "template num":  "13",
+        "composition":  "Natrum Sulph 3x., Ferr. Phos 3x Kali Sulph 3x., Ars. Alb.6x., Excipients q.s.",
+        "uses":  "Prevents eosinophils. Useful in conditions with a high concentration of eosinophils (eosinophil granulocytes) in the blood, as well as associated severe cough and shortness of breath.",
+        "dosage":  "One tablet four times a day or as directed by the physician.",
+        "quantity":  "25 gm.",
+        "catagory":  "respiratory"
+    },
+    {
+        "template num":  "14",
+        "composition":  "Each 5 ml. Contains: Abroma Augusta Ã˜ 0.05 ml, Aletris Farinosa Ã˜ 0.01 ml, Abroma Radix Ã˜ 0.05 ml, Caulophyllum Ã˜ 0.01 ml, Jonosia Ashoka Ã˜ 0.10 ml, Alfalfa Ã˜ 0.05 ml, Terminalia Arjuna Ã˜ 0.01 ml, Pulsatilla Nigra Ã˜ 0.02 ml, Viburnum Pr. Ã˜ 0.01 ml, Cinchona Off. Ã˜ 0.05 ml, Cratagus Oxy. Ã˜ 0.01 ml, Berberis Vul. Ã˜ 0.02 ml, Kali Brom 1X 0.5 mg, Alcohol 6.5% V/V, Excipients Q.S.",
+        "uses":  "Ladies Tonic. Corrects menstrual disturbances and excessive bleeding. Specially acts on female genitalia; useful for irregular, painful, scanty, or profuse menses. Effective in vertigo, leucorrhoeal discharge, tiredness during menstruation, back and cervical pain, violent colicky lower abdominal pain, and primary/secondary membranous dysmenorrhoea.",
+        "dosage":  "2 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "100 ml., 450 ml.",
+        "catagory":  "female"
+    },
+    {
+        "template num":  "15",
+        "composition":  "Each 5 ml contains: Acid Benz. Ã˜ 0.25 ml., Apis Mel 3X 0.50 ml., Graphites 3X 0.50 gm., Kali Iod 3X 0.50 gm., Mezereum 3X 0.50 gm., Petroleum 3X 0.25 ml., Sepia 3X 0.25 ml., Silicea 3X 0.50 gm., Sulphur 3X 0.25 ml., Thuja Oc. 3X 1.00 ml., Alcohol content 48% v/v",
+        "uses":  "For skin fungal infections. Treats chronic recurrent fungal infections, vulvovaginal candidiasis, bacterial vaginosis, thrush, skin lesions, trichomoniasis, nail bed dermatophytosis, peeling skin on hands and feet, ringworm, itching, skin rashes, athlete\u0027s foot, and pityriasis versicolor.",
+        "dosage":  "10-15 drops thrice a day with some water or as directed by the physician. Shake well before use.",
+        "quantity":  "30 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "16",
+        "composition":  "Each 5 ml contains: Berberis Aq. Ã˜ 0.05 ml., Curcuma L. 1X 0.02 ml., Azadirachta Ind. Ã˜ 0.02 ml., Sinapis Alb. 1X 0.05 ml., Ocimum Sanc. Ã˜ 0.01 ml., Hydrocotyle As. Ã˜ 0.02 ml., Oleum S. 1X 0.01 ml., Golden seal. 1X 0.05 ml., with Som. 1X 0.03 ml., Lanfil Ã˜ 0.01 ml., Glycerine 10% v/v., Aqua Rose 10% v/v., Purified water Q.S., Alcohol content 11.75% v/v.",
+        "uses":  "Topical lotion for skin fungal infections. Treats chronic recurrent fungal infections, vulvovaginal candidiasis, bacterial vaginosis, thrush, skin lesions, trichomoniasis, nail bed dermatophytosis, peeling skin, ringworm, itching, skin rashes, athlete\u0027s foot, and pityriasis versicolor. For external use only.",
+        "dosage":  "Spread all over the infected part of the body after bathing or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "17",
+        "composition":  "Each 100 ml. Contains: Piper Nigara 2X 2 % v/v, Nux. Vom. 3X 1 % v/v, Thymus 5X 1 % v/v, Asafotida 3X 2 % v/v, Hydrastis Can. 3X 1 % v/v, Lycopodium 2X 1 % v/v, Coriandium S 5X 1 % v/v, Carbo Veg 5X 2 % v/v, Alcohol 9% v/v, Syrupy base Q.S.",
+        "uses":  "Digestive Tonic and Homoeopathic Antacid. Effective for stomach trouble, gastrointestinal disorders, severe stomach pain, flatulence, burning sensation in the chest, heaviness after meals, hyperacidity, constipation, and eructation due to irregular diet. Regulates digestion.",
+        "dosage":  "Adults: 2 teaspoonful thrice a day. Children: 1 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "100 ml., 450 ml.",
+        "catagory":  "gastro"
+    },
+    {
+        "template num":  "18",
+        "composition":  "Each 25 gm. contains: Phytolacca D 3x, Calc. Flour 3x, Conium Mac. 6x, Baryta Carb 3x. in equal proportion, Excipients q.s.",
+        "uses":  "For enlarged and indurated glands. A harmless remedy for tumor-like glandular swellings and hard lumps anywhere on the body.",
+        "dosage":  "1-2 tablets 3 times daily or as directed by the physician.",
+        "quantity":  "25 gm",
+        "catagory":  "none"
+    },
+    {
+        "template num":  "19",
+        "composition":  "Each tablet contains: Calcarea Flour 3X 2.2% w/w HPI, Causticum 3X 2.2% w/w HPI, Silicea 3X 2.2% w/w HPI, Magnesia Carb. 3X 2.2% w/w HPI, Excipient Q.S.",
+        "uses":  "For cataract and glaucoma. Treats early-stage loss of sight, blurry or cloudy vision due to cataract or glaucoma, conjunctivitis, eye pain and swelling, disturbed circulation, and inflammation of the iris and cornea.",
+        "dosage":  "Adults: Take orally 1-2 tablets 3 times daily or as directed by the physician.",
+        "quantity":  "25 gm",
+        "catagory":  "none"
+    },
+    {
+        "template num":  "20",
+        "composition":  "Baptisia T. Ã˜ 2%, Echinacea A. Ã˜ 2%, Gun Powder 6 0.2%, Sarsaparilla Ã˜ 2%, Nat. Sulph 6 0.2%, Calc. Sulph 6 0.2%, Nat. Phos 6 0.2%, Azadirachta Ind. Ã˜ 2%, Hemidesmus Ã˜ 2%, Berberis Aq. Ã˜ 2%, Alcohol 10%, Syrup Q.S.",
+        "uses":  "Blood Purifier. Purifies blood to cure pimples, acne, and facial blemishes while enhancing skin glow. Prevents recurrence of boils, pustules, itching, eczema, pruritus, psoriasis, and dry, scaly, unhealthy, or rough skin.",
+        "dosage":  "Children: 1 teaspoonful thrice a day before meals. Adults: 2 teaspoonful thrice a day before meals or as directed by the physician.",
+        "quantity":  "100 ml. \u0026 450 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "21",
+        "composition":  "Acid Phos 6X, Jaborandi 2X, Lycopodium C 3X, Weisbadan 3X",
+        "uses":  "For healthy hair. Prevents hair loss and premature graying, regenerates dead hair roots to promote healthy growth, removes dandruff, and softens and adds shine to hair.",
+        "dosage":  "1-2 tablets 3 times a day or as directed by the physician.",
+        "quantity":  "25 gm.",
+        "catagory":  "hair"
+    },
+    {
+        "template num":  "22",
+        "composition":  "Ginseng 2X 0.10 ml., Alfalfa Ã˜ 0.50 ml., Damiana Ã˜ 0.10 ml., China Off. 2X 0.05 ml., Aswagandha Ã˜ 0.50 ml., Avena Sat. Ã˜ 0.50 ml., Granatum Ã˜ 0.05 ml., Nux Juglana Ã˜ 0.05 ml., Metalic Iron 4X 30 mg., Calc. Phos. 3X 60 mg., Pot. Phos. 3X 60 mg., Colour Caramel Q.S., Flavour Q.S., Alcohol content 10.5% v/v.",
+        "uses":  "For iron deficiency and anemia. Treats general debility, anemia due to chronic blood loss, anemia of pregnancy, dimorphic anemia, improper absorption of iron, and post-surgical weakness while boosting physical strength.",
+        "dosage":  "Adults: One teaspoonful three times a day. Children: One teaspoonful three times a day or as directed by the physician.",
+        "quantity":  "200 ml.",
+        "catagory":  "wellness"
+    },
+    {
+        "template num":  "23",
+        "composition":  "Ars. Sulph. Flav. 3x, Hydrocotyle Ã˜, Psoralia Ã˜, Sepia 3x, Somraj Ã˜",
+        "uses":  "Oral drops for white patches. Treats vitiligo and leucoderma causing white patches on the surface of the skin.",
+        "dosage":  "10-15 drops thrice a day with some water or as directed by the physician. Shake well before use.",
+        "quantity":  "30 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "24",
+        "composition":  "Calotropis G. Ã˜, Gynocardia Ã˜, Psoralia Cor. Ã˜, Hydrocotyle Ã˜, Vegitable oil q.s.",
+        "uses":  "Topical oil for white patches. Treats vitiligo and leucoderma causing white patches on the surface of the skin. For external use only.",
+        "dosage":  "Gently apply on the affected area 3-4 times daily using cotton or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "25",
+        "composition":  "Ars. Sulph. Flav. 3x, Arsenic Alb. 6x, Natrum Mur. 3x Hydrocotyle A. 3x, Myristica S. 3 x, Excipient q.s.",
+        "uses":  "Tablets for white patches. Treats vitiligo and leucoderma causing white patches on the surface of the skin.",
+        "dosage":  "One tablet thrice a day or as directed by the physician.",
+        "quantity":  "25 gm.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "26",
+        "composition":  "Each 5ml. Contains: Jonosia Ashoka Ã˜ 2.00%., Hydrastis Can. 3x 2.00%., Pulsatilla Nig. 3x 1.00%., Viber. Op. 2x 1.00%., Hemidesmus Ã˜ 1.00%., Aletris F. 2x 1.00%., Eupion 12x 2.00%., Ova Tosta 61.00%., Thalaspi B.P. 2x 2.00%., Borax 6 1.00%., Sepia 6X 1.00%., Alcohol Aprox. 7% v/v., Syrup base q.s.",
+        "uses":  "For leucorrhoea. Treats all types of leucorrhoea with milky, yellow, or watery discharge, especially in young girls at puberty, accompanied by backache, weakness, loss of appetite, anemia, tiredness, irritability, and vaginal itching, burning, or ulceration.",
+        "dosage":  "Two teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "100 ml., 200 ml., 450 ml.",
+        "catagory":  "female"
+    },
+    {
+        "template num":  "27",
+        "composition":  "Each 10 ml. Contains: Carduus Mar. 3x 0.01% v/v., Carica P 2x 0.01% v/v., Chelidonium 1x 0.001% v/v Chionanthus 1x 0.001% v/v., Kalmegh 2x 0.001% v/v., Myrica C 1x 0.001% v/v., Syrupy base q.s.",
+        "uses":  "Liver Tonic that rejuvenates the liver system. Useful in liver malignancy, sluggish liver, enlargement of liver, hepatitis, jaundice, loss of appetite, viral and bacterial liver infections, and cirrhosis of the liver with or without dropsy.",
+        "dosage":  "Adults: 2 teaspoonful thrice a day or as directed by the physician. Children: 1 teaspoonful thrice a day.",
+        "quantity":  "100 ml. \u0026 450 ml.",
+        "catagory":  "gastro"
+    },
+    {
+        "template num":  "28",
+        "composition":  "Alfalfa Ã˜ 0.10% ml., Avena Sativa Ã˜ 0.10 ml., Withania Som. Ã˜ 0.10 ml., Cinchona Ã˜ 0.05 ml., Damiana Ã˜ 0.10 ml., Ginseng Ã˜ 0.05 ml., Hydrastis Can. Ã˜ 0.10 ml., Passiflora In. Ã˜ 0.05 ml., Sabal Serr. Ã˜ 0.15 ml., Acid Phos Ã˜ 0.10 ml., Flavour Q.S., Malt (Sugar, Liquid glucose) Q.S., Colour Caramel Q.S., Alcohol Content 10.50% v/v.",
+        "uses":  "Family health malt and energy enhancer. Treats general debility, loss of appetite, anemic states, underweight, malnutrition and stunted growth in children, mental fatigue, pregnancy and lactation needs, anxiety, depression, and sleeplessness while boosting immunity.",
+        "dosage":  "Adults: 2 teaspoonful thrice a day. Children: 1 teaspoonful twice a day. Pregnant Women: 2 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "450 ml.",
+        "catagory":  "wellness"
+    },
+    {
+        "template num":  "29",
+        "composition":  "Lapsana Ã˜ 0.05 ml, Ratanhia Ã˜ 0.10 ml, Collinsonia Ã˜ 0.10 ml, Aesculus Hip Ã˜ 0.10 ml, Blumia Odo. Ã˜ 0.05 ml, Acid Nitric Ã˜ 0.05 ml, Paeonia Off 0.05 ml, Syrup Q.S., Alcohol 7% V/V Aprox.",
+        "uses":  "Relieves piles, fistula, fissure, and pilonidal sinus. Alleviates pain, bleeding, itching, and swelling in internal and external hemorrhoids, regulates bowel movements, relieves piles triggered by chronic constipation, straining, diarrhea, heavy lifting, obesity, or pregnancy, and helps avoid surgery in many cases.",
+        "dosage":  "Children: 1 teaspoonful thrice a day. Adults: 2 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "100 ml., 200 ml., 450 ml.",
+        "catagory":  "bowel"
+    },
+    {
+        "template num":  "30",
+        "composition":  "Each tablet contains equal proportions of: Ratanhia 3, Hamamelis Virginica 3X, Aesculus Hippocastanum 3X, Aloe Socotrina 6, Calcarea Fluorica 3X, Excipients q.s.",
+        "uses":  "Relieves piles. Treats painful or bleeding piles, fissures and associated pains, pain during passage of stools, and itching and burning in the anus.",
+        "dosage":  "Adults: 2 Tablets every three hours or as directed by the physician.",
+        "quantity":  "25 gm",
+        "catagory":  "bowel"
+    },
+    {
+        "template num":  "31",
+        "composition":  "Collinsonia Canadensis Q 2.00 ml H.P.I., Aesculus Hippocastanum 2X 0.50 ml H.P.I., Poeonia Officinalis 3X 0.50 ml H.P.I., Acidum Nitricum 12X 0.50 ml H.P.I., Hamamelis Virginiana Q 0.50 ml H.P.I., Plantago Majus 2X 0.50 ml H.P.I., Cimex 12X 0.50 ml H.P.I., Alcohol Content 75 to 79% V/V",
+        "uses":  "For burning and bleeding piles (hemorrhoids). Relieves itching, pain, bleeding, fissures, prolapse, ulceration, redness around the anus, burning after stool, and constipation.",
+        "dosage":  "Adults: 10-15 drops in half a cup of warm water thrice a day. Children: Half the adult dose or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "bowel"
+    },
+    {
+        "template num":  "32",
+        "composition":  "Each 5ml contains: Berberis Aqui Q H.P.I. 1.5 ml, Kali Brom 2X H.P.I. 0.025 gm, Pulsatilla 3X H.P.I. 0.5 ml, Cal Carb 3X H.P.I. 0.025 mg, Thuja Occi 5X H.P.I. 0.5 ml, Mangifera Ind. 2X H.P.I. 0.15 ml, Deionised Water \u0026 Excip. q.s. to 5 ml, Alcohol content 25.45% v/v",
+        "uses":  "Anti-melasma drops. Treats pigmentation disorders such as melasma, chloasma, dark patchy skin on the face, cheeks, chin, and bridge of the nose, premature aging signs, and sunburn.",
+        "dosage":  "20-30 drops 3-4 times a day or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "33",
+        "composition":  "Each 5 ml. Contains: Brahmi Ã˜ 0.125 ml, Anacardium Ori. Ã˜ 0.125 ml, Ashwagandha Ã˜ 0.125 ml, Alcohol 6% v/v, Syrup Q.S.",
+        "uses":  "Brain tonic and mind booster. Beneficial for mental workers and students experiencing examination fear, lack of confidence, nervousness, mental tension, impatience, insomnia, delusion, brain weakness, and forgetfulness. Enhances thinking power, memory, focus, expression, and cerebral blood circulation.",
+        "dosage":  "Adults: 2 teaspoonful thrice a day. Children: Half the adult dose or as directed by the physician.",
+        "quantity":  "100 ml.",
+        "catagory":  "nervous"
+    },
+    {
+        "template num":  "34",
+        "composition":  "Not specified (Product: Morning Fresh)",
+        "uses":  "For gas and constipation. Eliminates heartburn, helps treat constipation, eases bowel movements, removes stomach gas and acidity, aids food digestion, treats vomiting and indigestion, and addresses common IBS symptoms (constipation, diarrhea, mixed bowel habits, mucus in stool, incomplete evacuation, and frequent loose stools).",
+        "dosage":  "Not specified",
+        "quantity":  "Not specified",
+        "catagory":  "bowel"
+    },
+    {
+        "template num":  "35",
+        "composition":  "Each ml contains: Bryonia Alba Q 0.10 ml, Cascara Sagrada Q 0.10 ml, Senna Q 0.10 ml, Terminalia Arjuna Q 0.10 ml, Syrup 2.00 ml, Caramel Colour 0.01 ml, Purified Water Q.S., Alcohol Content 2.50% v/v",
+        "uses":  "For gas and constipation. An effective purgative in chronic constipation and intestinal toxemia; harmlessly relieves habitual constipation accompanied by gas troubles.",
+        "dosage":  "Adults: 20-30 drops with 10 ml of water 3-4 times a day. Children: 05-15 drops in 5 ml of water 3-4 times a day or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "bowel"
+    },
+    {
+        "template num":  "36",
+        "composition":  "Each 5ml. Contains: Damiana Ã˜ 0.10 ml, Selenium Ã˜ 0.10 ml, Tribulus Terretris Ã˜ 0.10 ml, Caladium Seg. Ã˜ 0.10 ml, Salix Nig. Ã˜ 0.10 ml, Ginseng Ã˜ 0.10 ml, Withania Som Ã˜ 0.10 ml, Avena Sat. Ã˜ 0.10 ml, Agnus Cast Ã˜ 0.10 ml, Moschus Ã˜ 0.10 ml, Alcohol 9%, Syrupy base Q.S.",
+        "uses":  "Male vitality and vigor tonic. Useful in functional, physical, and idiopathic impotency, lack of retention (premature ejaculation), sexual neurasthenia, sexual and senile debility, performance anxiety, lack of male libido, painful coitus, and deficient spermatozoa.",
+        "dosage":  "2 teaspoonful 3 times a day with some water or as prescribed by the physician.",
+        "quantity":  "100 ml. \u0026 450 ml.",
+        "catagory":  "male"
+    },
+    {
+        "template num":  "37",
+        "composition":  "Withania Somnifera (Ashwagandha) 1X 5.00% H.P.I., Damiana (Tumera) 2X 5.00% H.P.I., Aegle Folia 1X 5.00% H.P.I., Acidum Phosphoricum 4X 5.00% H.P.I., Nuphar Lutea 2X 5.00% H.P.I., Yohimbinum 4X 5.00% H.P.I., Dioscorea Vilosa 3X 5.00% H.P.I., Nux Vomica 4X 5.00% H.P.I., Agnus Castus 4X 5.00% H.P.I., Sabal Serrulata 1X 5.00% H.P.I., Alcohol Content 40 to 44% V/V, Excipients Q.S.",
+        "uses":  "Rejuvenator for power and energy. Treats spermatorrhoea, erectile dysfunction, premature ejaculation, nervous weakness, nocturnal emissions, and loss of libido or complete impotency.",
+        "dosage":  "Adults: 20-30 drops in half a cup of warm water thrice a day.",
+        "quantity":  "30 ml.",
+        "catagory":  "male"
+    },
+    {
+        "template num":  "38",
+        "composition":  "Arnica Mont Ã˜ 0.05 ml, Bryonia Ã˜ 0.05 ml, Rhus Tox Ã˜ 0.05 ml, Dulcamara Ã˜ 0.05 ml, Ruta G Ã˜ 0.05 ml, Rhododendron 3 0.0937 ml, Benzoicum Acidum 3 0.0937 ml, Kali Iodide 3X 12.5 mg, Alcohol 6.6% V/V",
+        "uses":  "Relieves pain and relaxes muscles. Useful for myalgia, inflammation of vertebrae and joints, spondylitis, pain in lumbago, hips, loins, heels, and soles due to sprains and strains, rheumatic pain, arthritis, sciatica, and neuralgia.",
+        "dosage":  "2 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "100 ml., 200 ml., 450 ml.",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "39",
+        "composition":  "Apis Mellifica 3X 0.50 ml H.P.I., Arsenicum Album 3X 0.50 ml H.P.I., Iodium 3X 0.50 ml H.P.I., Lilium tiglium 3X 0.50 ml H.P.I., Conium Maculatum 3X 0.50 ml H.P.I., Lac Caninum 6 0.50 ml H.P.I., Hepar Sulphuris Calcaueu 3X 0.50 ml H.P.I., Belladonna 3X 0.50 ml H.P.I., Calcarea Cartonica 3X 0.50 ml H.P.I., Alcohol Content 40 to 44% V/V, Excipients Q.S.",
+        "uses":  "For ovarian problems and regulating menses. Used for cyst formations on the ovaries, ovarian swellings, uterine bleeding or ulcers, dull, aching, or sudden sharp pain and heaviness in the lower abdomen, weakness, irregular menstrual periods, and pain during intercourse or bowel movements.",
+        "dosage":  "Take 50 drops in half a cup of water 4 times a day for 4 days. After 4 days, take 30 drops 3 times a day or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "female"
+    },
+    {
+        "template num":  "40",
+        "composition":  "Each ml contains: Bryonia Alba Q 10.00% v/v, Gaultheria Procumbens Q 20.00% v/v, Guaiacum Q 20.00% v/v, Colocynthis Q 20.00% v/v, Dioscorea Villosa Q 20.00% v/v, Purified Water Q.S., Alcohol Content 60.00% v/v",
+        "uses":  "For pain relief. Treats rheumatism of the knee joint, muscle cramps and stiffness, injuries, sprains, paralysis, gout, sciatica, and joint pain and swelling due to osteoarthritis and arthritis.",
+        "dosage":  "Adults: 20-30 drops with 10 ml of water 3-4 times a day. Children: 05-15 drops in 5 ml of water 3-4 times a day or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "41",
+        "composition":  "Each 15ml. Contains: Arnica Mont 1.66 ml., Symphytum 1.66 ml., Belladonna 1.66 ml., Gaultheria Oil 0.50 ml., Eucalyptus Oil 1.33 ml., Turpentine Oil 1.33 ml., Mustard Oil Q.S.",
+        "uses":  "Useful in cases of pain and inflammations, arthritis, backache, spondylitis, sciatica, gout, rheumatism, lumbago, neuralgia, myalgias, knee pain, sprains, strains, and lameness and swelling of joints. Also available as Pain Killer Spray. For external use only.",
+        "dosage":  "Gently massage on the affected area 3-4 times daily until complete relief or as directed by the physician.",
+        "quantity":  "30 ml., 100 ml. (Oil); 50 ml. (Spray)",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "42",
+        "composition":  "Chamomilla 5X 0.25 ml, Iodium 3X 0.25 ml, Kali Phos 4X 0.025 gm, Ferrum Phos 3X 0.025 gm, Calcaria Phos 6X 0.10 gm, Cup.Oxy. Nig.3X 0.05 gm, Cina 3X 0.25 ml, Cypripedium 3X 0.025 ml, Chelone G 3X 0.10 ml, Cateria Nepeta 2X 0.025 ml, D. Water \u0026 Excipients Q.S.",
+        "uses":  "Tonic for infants and children. Useful during dentition, diarrhoea, vomiting of milk, promoting appetite and digestion, boosting immunity, and preventing children from falling ill frequently.",
+        "dosage":  "0 to 1 year: 2.5 ml; 1 to 2 years: 5 ml; 3 years \u0026 above: 5 to 10 ml thrice a day or as directed by the physician.",
+        "quantity":  "100 ml., 450 ml.",
+        "catagory":  "children"
+    },
+    {
+        "template num":  "43",
+        "composition":  "Chimaphilla 3X 10% v/v, Pareira Brava 3X 10% v/v, Sabal Serrulata 2X 20% v/v, Pulsatilla 3X 10% v/v, Clematis Erecta 3X 10% v/v, Conium macultatum 3X 10% v/v, Alcohol Content 60% v/v",
+        "uses":  "For prostate gland disorders. Treats acute and chronic consequences of enlarged prostate, difficulty and hesitation in urination, frequent urination, weak stream, dribbling at the end of urination, and painful urination.",
+        "dosage":  "Adults: 10-50 drops in half a cup of warm water thrice a day.",
+        "quantity":  "30 ml.",
+        "catagory":  "urinary"
+    },
+    {
+        "template num":  "44",
+        "composition":  "Not specified (Product showcase: BT Rhumo Care Syrup/Tablets, BT Pain Off Drops, BT Pain Killer Spray/Oil)",
+        "uses":  "Guidelines for knee pain relief and arthritis prevention. Recommends consulting a doctor for joint pain and stiffness, maintaining a daily routine, regular exercise and walking, using a cane on stairs, avoiding cold air/water/dampness, avoiding sitting cross-legged with knee pain, protecting joints from injury, proper posture, avoiding obesity and smoking, consuming a calcium and Vitamin D-rich diet, avoiding overly soft mattresses, exercising 30 minutes 5 days a week, practicing yoga/stress management, and getting adequate sleep.",
+        "dosage":  "Not specified",
+        "quantity":  "Not specified",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "45",
+        "composition":  "Each 5ml. Contains: Acid. Benz 3X 0.10 ml, Colchicum 3X 0.10 ml, Dulcamara 3X 0.05 ml, Ledum Pal 3X 0.50 ml, Natrum Salicylic 3X 0.50 gm, Rhus Tox 3X 0.25 ml, Arnica Mont 3X 0.05 ml, Gelsemium 3X 0.05 ml, Rhododendron 3X 0.05 ml, Ruta G 3X 0.05 ml, Syrup of Sugar 1.00 ml, Colour Caramel 0.05 ml, Flavour 0.03 ml, Purified Water. Q.S., Alcohol Strength 10.5 V/V",
+        "uses":  "Syrup for rheumatic pain. Treats osteoarthritis, rheumatoid arthritis, sciatica, joint pain, muscle and bone inflammation, swelling with pain, sprains, strains, and gout. Anti-inflammatory action improves mobility and reduces stiffness.",
+        "dosage":  "2 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "100 ml., 200 ml., 450 ml.",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "46",
+        "composition":  "Each tablet contains equal proportions of: Kali Bromatum 3X (T) 12 mg., Kali Phosphoricum 3X (T) 40 mg., Magnesia Phosphoricum 3X (T) 20 mg., Ferrum Phosphoricum 3X (T) 20 mg., Natrum Salicylicum 2X (T) 60 mg., Arnica Montana Q 0.20 ml, Ledum Palustre Q 0.12 ml, Rhus Toxicodendron Q 0.20 ml, Colchicum Autumnale Q 0.04 ml, Belladonna Q 0.08 ml, Excipients Saccharum Lactis q.s. to 400 mg. Q.S.",
+        "uses":  "Tablets for rheumatic pain. Treats osteoarthritis, rheumatoid arthritis, sciatica, joint pain, muscle and bone swelling, sprains, strains, inflammation with pain, and gout.",
+        "dosage":  "4 tablets every three hours or as directed by the physician.",
+        "quantity":  "25 gm",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "47",
+        "composition":  "Gnaphalium Polycephalum 2X 0.40 ml H.P.I., Ledum Palustre 2X 0.40 ml H.P.I., Manganum Acticum 6 0.40 ml H.P.I., Rhus Taxicodendron 2X 0.40 ml H.P.I., Aconitum Napellus 6 0.40 ml H.P.I., Coffea 6 0.40 ml H.P.I., Cimicifuga Racemosa 2X 0.40 ml H.P.I., Kalmia Latifolia 2X 0.40 ml H.P.I., Colocynth 2X 0.40 ml H.P.I., Dioscorea 2X 0.40 ml H.P.I., Excipients Q.S., Alcohol Content 75 to 79% V/V",
+        "uses":  "For sciatica cramps. Treats sciatica resulting from prolapse of the vertebral disc, lower back pain, nerve pain and formication in legs, muscular and arthritic pain, and cramping or dragging pain from hip to ankles.",
+        "dosage":  "Adults: 10-15 drops in half a cup of warm water thrice a day. Children: Half the adult dose or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "48",
+        "composition":  "Calcarea Carb 3X HPI 5% v/v, Thyroidinum 3X HPI 5% v/v, Fucus Ves Q HPI 40% v/v, Phytolacca Berry Q HPI 40% v/v, Excipients Q.S., Alcohol Content 60% v/v",
+        "uses":  "For thyroid, fat control, and weight management. Addresses the tendency to gain extra weight due to faulty glandular secretion, regulates thyroid and body fat, promotes a healthy and toned physique, and treats incipient goitre.",
+        "dosage":  "Take 50 drops in half a cup of water 4 times a day for 4 days. After 4 days, take 30 drops 3 times a day or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "lifestyle"
+    },
+    {
+        "template num":  "49",
+        "composition":  "Rhus Tox 3x., Calcaria Flour. 3x., Arnica Mont. 3x., Lachnanthes T.3x., Lactose q.s.",
+        "uses":  "For instant relief from cervical spondylitis. Treats neck and spinal pain, jerking, cramping, and twitching of muscles, numbness and stiffness in the neck and back, vertigo, and headache.",
+        "dosage":  "One tablet four times a day (or thrice daily as noted in Hindi text) or as directed by the physician.",
+        "quantity":  "25 gm.",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "50",
+        "composition":  "Berberis Vul Ã˜ 0.125 ml, Sarsaprilla Ã˜ 0.125 ml, Cantharis Ã˜ 0.025 ml, Hydrangea Ã˜ 0.025 ml, Ocimum Can Ã˜ 0.125 ml, Equisetum-H Ã˜ 0.025 ml, Parera Brava Ã˜ 0.025 ml, Colour: Caramel flavour syrup Q.S. Aqua to make 5 ml.",
+        "uses":  "Specially for renal colic and renal/gallbladder problems. Treats nephrolith (renal calculi/kidney stones), nephritis (kidney inflammation), urodynia (burning, cutting, and painful urination), nephralgia (violent pain in kidney, ureter, and bladder), nephrorrhagia/haematuria (red/bloody urination), and nephrism (debility due to kidney disorder).",
+        "dosage":  "2 teaspoonful thrice a day, or repeated more frequently during acute painful conditions, or as directed by the physician.",
+        "quantity":  "100 ml., 200 ml., 450 ml.",
+        "catagory":  "urinary"
+    },
+    {
+        "template num":  "51",
+        "composition":  "Beberis Vulgaris 2X 5.00 % H.P.I., Cantharis 4X 5.00 % H.P.I., Acidum Oxalicum 6X 5.00 % H.P.I., Ocimum Canum 2X 5.00 % H.P.I., Calcarea Renalis 6X 5.00 % H.P.I., Sarsaparilla 2X 5.00 % H.P.I., Pareira Brava 2X 5.00 % H.P.I., Dioscorea Villosa 3X 5.00 % H.P.I., Hydrangea Arborescens 3X 5.00 % H.P.I., Epigea Repens 3X 5.00 % H.P.I., Alcohol Content 40% V/V, Excipients Q.S.",
+        "uses":  "For renal calculi (kidney and gallstones). Relieves sharp, tearing pain in the kidneys, dissolves stones to promote kidney health, and treats oxalate uric acid in urine as well as reddish and glairy urine with epithelial cells.",
+        "dosage":  "Adults: 10-15 drops in half a cup of warm water thrice a day. Children: Half the adult dose or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "urinary"
+    },
+    {
+        "template num":  "52",
+        "composition":  "Belladonna Ã˜ 0.06 ml, Bryonia A Ã˜ 0.06 ml, Gelsemium Ã˜ 0.06 ml., Ferr. Phos 3X 125 mg, Aconite Nap Ã˜ 0.06 ml, China Off Ã˜ 0.06 ml., Eupat Perf Ã˜ 0.06 ml, Azadirachta Ã˜ 0.05 ml, Ocimum S. Ã˜ 0.06 ml., Andrograph P Ã˜ 0.60 ml, Alcohol 8% V/V Syrup base Q.S.",
+        "uses":  "For all types of fever. Provides immediate relief from fever associated with flu, common cold, sneezing, and watering from the eyes and nose; quickly brings down high body temperature.",
+        "dosage":  "Children: 1 teaspoonful with lukewarm water thrice a day. Adults: 2 teaspoonful thrice a day or as directed by the physician.",
+        "quantity":  "60 ml., 100 ml., 450 ml.",
+        "catagory":  "none"
+    },
+    {
+        "template num":  "53",
+        "composition":  "Each 10 ml contains: Conium maculatum 4X 2.0 ml, Arsenicum Iodatum 6X 1.0 mg, Carbo animals 3X 1.0 mg, Clematis erecta 3X 2.0 ml, Galium aparine 6X 1.0 ml, Hydrastis Canadensis 2X 2.0 ml, Phytolacca decandra 3X 1.0 ml, Alcohol Content 65% v/v",
+        "uses":  "For benign tumors. Treats hyperplasia of the lymph glands, benign or malignant lumps, cysts, glandular swellings, small nodules or boils in tissues, and acts as a regenerator of diseased tissue.",
+        "dosage":  "Adults: 10-15 drops in half a cup of warm water thrice a day. Children: Half the adult dose or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "none"
+    },
+    {
+        "template num":  "54",
+        "composition":  "Thlaspi Bursa Pastoris 1X 0.50 ml H.P.I., Urtica Urens Q 1.00 ml H.P.I., Calotropis Gigartea 12X 1.00 ml H.P.I., Acidum Benzcicum 3X 0.50 ml H.P.I., Natrum Phosphoricum 12X 0.50 ml H.P.I., Berberis Vulgaris 3X 1.00 ml H.P.I., Staphasagria 12X 0.50 ml H.P.I., Alcohol Content 75 to 79% V/V",
+        "uses":  "For hyperuricemia (high uric acid levels). Relieves pain, redness, inflammation, and stiffness in joints caused by elevated uric acid.",
+        "dosage":  "Adults: 10-15 drops in half a cup of warm water thrice a day. Children: Half the adult dose or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "ortho"
+    },
+    {
+        "template num":  "55",
+        "composition":  "Aconitum napelles 3X 0.50 ml H.P.I., Belladonna Q 0.50 ml H.P.I., Apis melifica 3X 0.50 ml H.P.I., Berberis vulgaris Q 0.50 ml H.P.I., Borax 3X 0.50 gm H.P.I., Chimaphila urnbellata Q 0.25 ml H.P.I., Clematis orecta 3X 0.25 ml H.P.I., Equisetum hyemala 3X 0.25 ml H.P.I., Cantharis 3X 0.25 ml H.P.I., Sarsaparilla Q 0.50 gm H.P.I., Lycopodium clavatum Q 0.25 ml H.P.I., Sepia Q 0.25 ml H.P.I., Staphysagria Q 0.125 ml H.P.I., Nux vomica Q 0.125 ml H.P.I., Alcohol Content 40 to 44% V/V, Excipients Q.S.",
+        "uses":  "For urinary tract infections (UTIs). Relieves burning sensation while urinating, frequent or intense urge to urinate, cloudy, white-clotted, dark, bloody, or foul-smelling urine, pubic bone pain, fatigue, shakiness, fever or chills, and back or lower abdominal pain.",
+        "dosage":  "50 drops in half a cup of water 4 times daily for 4 days. After 4 days, take 30 drops 3 times a day or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "urinary"
+    },
+    {
+        "template num":  "56",
+        "composition":  "Alfalfa 3x 6%, Calcarea Phosphorica 6 6%, Alcohol Conten 12% v/v in purified water Q.S.",
+        "uses":  "Veterinary tonic for livestock and birds. Promotes weight gain, improves digestion and appetite, increases milk lactation in dairy animals, strengthens eggshells, and boosts stamina in stud animals and flying/domestic birds (such as pigeons and poultry).",
+        "dosage":  "Cow/Buffalo/Mare: 20-30 ml once daily. Ewe/Doe/Goats: 10-15 ml once daily. Poultry/Pets (per 100 birds)/Chicken/Pigeon: 10 ml once daily after meal. Thoroughly mix indicated quantity in water or feed, or as directed by the veterinarian.",
+        "quantity":  "450 ml.",
+        "catagory":  "none"
+    },
+    {
+        "template num":  "57",
+        "composition":  "Thuja Occ. 3x 0.0066 gm., Acid Nit. 3x 0.0066 gm., Causticum 3x, 0.0066 gm., Antim Crud. 3x 0.0066 gm., Excipient q.s.",
+        "uses":  "Tablets for relief from all types of warts, fig-warts, tubular warts, and corns.",
+        "dosage":  "One tablet thrice a day or as directed by the physician.",
+        "quantity":  "25 gm.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "58",
+        "composition":  "Thuja Occ. 1x 4.00%, Calc. Flour 1x 1.00%, Antim crud 1x 1.00%, Glycerine \u0026 Excipients q.s.",
+        "uses":  "Topical lotion for relief from warts, fig-warts, tubular warts, and corns on the surface of the skin. For external use only.",
+        "dosage":  "Gently apply on the affected area 3-4 times daily using cotton or as directed by the physician.",
+        "quantity":  "30 ml.",
+        "catagory":  "skin"
+    },
+    {
+        "template num":  "59",
+        "composition":  "Phenolphthalein 1x 270 mg., Sulphur 1x 30 mg., Senna 1x 30 mg., Excipients q.s.",
+        "uses":  "For constipation and bowel movement. Provides relief from constipation, indigestion, hard stools, anal itching, and a sense of incomplete or infrequent stools while toning up the intestine.",
+        "dosage":  "Adults: 2-4 tablets at bedtime with lukewarm water. Children: 1-2 tablets at bedtime with lukewarm water or as directed by the physician.",
+        "quantity":  "25 gm.",
+        "catagory":  "bowel"
+    },
+    {
+        "template num":  "60",
+        "composition":  "Prepared from best quality herbs and original crude drugs following Indian Pharmacopoeia rules and GMP standards (Example shown: Berberis Vulgaris Q).",
+        "uses":  "Mother Tincture. Prepared from natural crude herbs with electronic infrared moisture analysis per H.P.I. standards and hydraulic press extraction for maximum efficacy as an authentic homoeopathic treatment.",
+        "dosage":  "As directed by the physician.",
+        "quantity":  "30 ml., 100 ml. \u0026 500 ml",
+        "catagory":  "none"
+    },
+    {
+        "template num":  "61",
+        "composition":  "Potentised homoeopathic medicines prepared from imported back potencies using grain-based ENA (alcohol free from aldehydes and ketones) via a K-Tronic Potentizer (Example shown: Belladonna 200).",
+        "uses":  "Dilution / Potentisation. Core potentised homoeopathic remedies prepared with 99.6% precision for clinical treatment based on physician diagnosis.",
+        "dosage":  "As directed by the physician.",
+        "quantity":  "30 ml., 100 ml. \u0026 500 ml",
+        "catagory":  "none"
+    }
+]

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { company, categories } from '../data';
+import { company } from '../data';
 
 export default function Footer() {
   return (
@@ -26,7 +26,7 @@ export default function Footer() {
         </div>
         <div className="footer-products">
           <h3>Products</h3>
-          {categories.map((c) => <p key={c.slug}><Link href={`/products/#${c.slug}`}>{c.name}</Link></p>)}
+          <p><Link href="/products/">View Product Catalogue</Link></p>
         </div>
         <div>
           <h3>Contact</h3>
