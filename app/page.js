@@ -4,6 +4,7 @@ import Banner from './components/Banner';
 import Slot from './components/Slot';
 import { findBanners } from './images';
 import { company } from './data';
+import { getProductById } from './products/productData';
 
 const healthCategories = [
   ['heart', 'Heart & Blood', 'M12 20.5C12 20.5 4.5 15.2 4.5 9.5C4.5 6.8 6.6 4.75 9.2 4.75C10.7 4.75 11.5 5.45 12 6.3C12.5 5.45 13.3 4.75 14.8 4.75C17.4 4.75 19.5 6.8 19.5 9.5C19.5 15.2 12 20.5 12 20.5Z'],
@@ -45,7 +46,7 @@ export default function Home() {
           <h2>Boericke &amp; Taxon: Browse by Health Category</h2>
           <div className="health-category-grid">
             {healthCategories.map(([id, label, path]) => (
-              <Link href="/products/" className="health-category-button" key={id}>
+              <Link href={`/categories/${id}/`} className="health-category-button" key={id}>
                 <span className="health-category-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"><path d={path} /></svg>
                 </span>
@@ -62,13 +63,13 @@ export default function Home() {
           <div className="reference-product-grid">
             {bestSellers.map((product) => (
               <article className="reference-product-card" key={product.page}>
-                <Link href="/products/" className="reference-product-image" aria-label={`View ${product.name}`}>
+                <Link href={`/products/${product.page}/`} className="reference-product-image" aria-label={`View ${product.name}`}>
                   <Image src={`/catalog/${product.page}.jpg`} alt={`${product.name} catalogue image`} width={720} height={720} />
                 </Link>
                 <div className="reference-product-copy">
                   <span>{product.label}</span>
-                  <h3>{product.name}</h3>
-                  <Link href="/products/">View details <span aria-hidden="true">→</span></Link>
+                  <h3><Link href={`/products/${product.page}/`}>{product.name}</Link></h3>
+                  <Link href={`/products/${product.page}/`}>View details <span aria-hidden="true">→</span></Link>
                 </div>
               </article>
             ))}
@@ -80,12 +81,15 @@ export default function Home() {
         <div className="reference-wrap">
           <div className="reference-section-heading"><h2>Our Top Picks</h2></div>
           <div className="reference-top-grid">
-            {[['catalog/60.jpg', 'Belladonna 200', 'Classical Dilutions'], ['catalog/60a.jpg', 'Berberis Vul Q', 'Mother Tincture']].map(([image, name, label]) => (
-              <article className="reference-top-card" key={name}>
-                <Link href="/products/" className="reference-top-image"><Image src={`/${image}`} alt={name} width={520} height={420} /></Link>
-                <div className="reference-top-copy"><span>{label}</span><h3>{name}</h3><Link href="/products/">View Product →</Link></div>
-              </article>
-            ))}
+            {[[61, 'Classical Dilution'], [60, 'Mother Tincture']].map(([page, label]) => {
+              const product = getProductById(page);
+              return product ? (
+                <article className="reference-top-card" key={product.id}>
+                  <Link href={`/products/${product.id}/`} className="reference-top-image"><Image src={product.images[0]} alt={product.name} width={520} height={420} /></Link>
+                  <div className="reference-top-copy"><span>{label}</span><h3><Link href={`/products/${product.id}/`}>{product.name}</Link></h3><Link href={`/products/${product.id}/`}>View Product →</Link></div>
+                </article>
+              ) : null;
+            })}
           </div>
         </div>
       </section>
@@ -112,13 +116,16 @@ export default function Home() {
           <div className="reference-section-heading"><h2>Targeted Health Care</h2><p>Dedicated homoeopathic care guides for everyday organ and system wellness.</p></div>
           <div className="reference-care-grid">
             {[
-              ['/templates/category-syrup.jpg', 'Stomach Care', 'Acidin Syrup', 'Stomach & Digestive Balance', 'Gentle homoeopathic support for acidity, indigestion, and everyday gastric comfort.'],
-              ['/templates/category-drops-syrups.png', 'Lungs Care', 'Cofdin Cough Syrup', 'Lungs & Respiratory Relief', 'Classical dilutions and drops formulated to soothe seasonal cough, congestion, and clear breathing.'],
-              ['/templates/category-dilutions.png', 'Heart & Blood', 'Beepeedin Drops', 'Heart & Blood Pressure Support', 'Targeted circulatory drops crafted to help maintain steady blood pressure and daily vitality.'],
-              ['/templates/category-ointments.png', 'Joints & Mobility', 'Pain Killer Oil', 'Joint & Muscle Comfort', 'External herbal-homoeopathic oil blend for soothing stiff joints, backaches, and muscle strain.'],
-            ].map(([image, category, product, title, text]) => (
-              <article className="reference-care-card" key={title}><div className="reference-care-image"><Image src={image} alt="" width={720} height={420} /></div><div className="reference-care-copy"><div className="reference-care-meta"><span>{category}</span><span>{product}</span></div><h3>{title}</h3><p>{text}</p><Link href="/products/">Order {product} <span aria-hidden="true">›</span></Link></div></article>
-            ))}
+              [1, '/templates/category-syrup.jpg', 'Stomach Care', 'Stomach & Digestive Balance', 'Gentle homoeopathic support for acidity, indigestion, and everyday gastric comfort.'],
+              [9, '/templates/category-drops-syrups.png', 'Lungs Care', 'Lungs & Respiratory Relief', 'Classical dilutions and drops formulated to soothe seasonal cough, congestion, and clear breathing.'],
+              [6, '/templates/category-dilutions.png', 'Heart & Blood', 'Heart & Blood Pressure Support', 'Targeted circulatory drops crafted to help maintain steady blood pressure and daily vitality.'],
+              [41, '/templates/category-ointments.png', 'Joints & Mobility', 'Joint & Muscle Comfort', 'External herbal-homoeopathic oil blend for soothing stiff joints, backaches, and muscle strain.'],
+            ].map(([page, image, category, title, text]) => {
+              const product = getProductById(page);
+              return product ? (
+                <article className="reference-care-card" key={product.id}><Link href={`/products/${product.id}/`} className="reference-care-image"><Image src={image} alt="" width={720} height={420} /></Link><div className="reference-care-copy"><div className="reference-care-meta"><span>{category}</span><span>{product.name}</span></div><h3><Link href={`/products/${product.id}/`}>{title}</Link></h3><p>{text}</p><Link href={`/products/${product.id}/`}>View {product.name} <span aria-hidden="true">›</span></Link></div></article>
+              ) : null;
+            })}
           </div>
         </div>
       </section>

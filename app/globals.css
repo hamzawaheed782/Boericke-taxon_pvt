@@ -482,6 +482,45 @@ nav a:hover, nav a.active { color:#0b6b3a; }
 .catalog-summary { min-height:40px; margin:0 0 10px; font-size:.8rem; }
 .catalogue-enquire { display:inline-flex; gap:7px; color:#0b6b3a; font-size:.8rem; font-weight:800; }
 
+/* Responsive health-category catalogue pages */
+.health-category-page { color:#181c1b; }
+.health-category-page-heading { padding-top:clamp(28px,5vw,52px); padding-bottom:18px; }
+.health-category-page-heading h1 { margin:0 0 12px; color:#1e2b58; font-family:'Libre Bodoni',Georgia,serif; font-size:clamp(2rem,4vw,2.8rem); line-height:1.15; }
+.health-category-page-heading p { max-width:720px; margin:18px 0 0; color:#3f4940; }
+.health-category-breadcrumb { display:flex; flex-wrap:wrap; align-items:center; gap:9px; color:#59635c; font-size:.84rem; }
+.health-category-breadcrumb a { color:#124874; text-decoration:underline; text-underline-offset:3px; }
+.health-category-breadcrumb [aria-current="page"] { color:#181c1b; }
+.health-category-catalog { padding-top:12px; padding-bottom:64px; }
+.health-category-catalog-heading { display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:18px; }
+.health-category-catalog-heading h2 { margin:0; color:#1e2b58; font-family:'Libre Bodoni',Georgia,serif; }
+.health-category-catalog-heading h2::after { display:none; }
+.health-category-count { color:#59635c; font-size:.85rem; }
+.health-category-product-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.health-category-product-card { display:flex; min-width:0; flex-direction:column; overflow:hidden; border:1px solid #dfe5df; border-radius:12px; background:#fff; transition:box-shadow .2s,transform .2s; }
+.health-category-product-card:hover { box-shadow:0 10px 24px #1e2b5818; transform:translateY(-2px); }
+.health-category-product-image { display:grid; aspect-ratio:1/1; place-items:center; padding:16px; background:#e8eef3; }
+.health-category-product-image img { width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; }
+.health-category-product-copy { display:flex; flex:1; flex-direction:column; align-items:flex-start; padding:16px; }
+.health-category-product-copy h3 { margin:0 0 8px; font:700 1rem/1.4 'Manrope',sans-serif; }
+.health-category-product-copy h3 a { color:#1e2b58; }
+.health-category-product-copy h3 a:hover { color:#0b6b3a; }
+.health-category-product-copy p { margin:0 0 14px; color:#59635c; font-size:.83rem; line-height:1.6; }
+.health-category-product-link { display:inline-flex; align-items:center; gap:7px; margin-top:auto; color:#0b6b3a; font-size:.82rem; font-weight:800; }
+.health-category-empty { padding:24px; border:1px solid #dfe5df; border-radius:12px; background:#f7faf8; color:#59635c; }
+@media (max-width:760px) {
+  .health-category-product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+  .health-category-catalog { padding-bottom:44px; }
+}
+@media (max-width:420px) {
+  .health-category-wrap { padding-left:14px; padding-right:14px; }
+  .health-category-product-grid { gap:10px; }
+  .health-category-product-image { padding:8px; }
+  .health-category-product-copy { padding:11px; }
+  .health-category-product-copy h3 { font-size:.84rem; }
+  .health-category-product-copy p { font-size:.74rem; }
+  .health-category-product-link { font-size:.74rem; }
+}
+
 /* Blog and contact layouts */
 .blog-feature-section { background:#fff; }
 .blog-featured-card { display:grid; grid-template-columns:1fr 1fr; overflow:hidden; border:1px solid #dfe5df; border-radius:14px; background:#f1f4f2; }
@@ -643,4 +682,60 @@ footer h3 { font-family:'Manrope',sans-serif; }
   .health-category-button { min-height:128px; gap:9px; padding:14px 8px 12px; }
   .health-category-icon { width:52px; height:52px; }
   .health-category-label { font-size:.75rem; }
+}
+
+/* Responsive product detail pages */
+.product-detail-page { color:#181c1b; }
+.product-breadcrumb { display:flex; flex-wrap:wrap; align-items:center; gap:9px; padding-top:24px; padding-bottom:18px; color:#59635c; font-size:.84rem; }
+.product-breadcrumb a { color:#124874; text-decoration:underline; text-underline-offset:3px; }
+.product-breadcrumb [aria-current="page"] { color:#181c1b; }
+.product-detail-hero { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); align-items:start; gap:clamp(28px,6vw,76px); padding-top:12px; padding-bottom:64px; }
+.product-gallery { min-width:0; }
+.product-gallery-main { position:relative; aspect-ratio:1/1; overflow:hidden; border-radius:14px; background:#edf2f6; }
+.product-gallery-main img { object-fit:contain; padding:clamp(18px,4vw,48px); }
+.product-gallery-thumbnails { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px; }
+.product-gallery-thumbnail { position:relative; width:72px; height:72px; overflow:hidden; border:2px solid transparent; border-radius:9px; background:#edf2f6; cursor:pointer; }
+.product-gallery-thumbnail.active { border-color:#124874; }
+.product-gallery-thumbnail img { object-fit:contain; padding:5px; }
+.product-detail-summary { display:flex; min-width:0; flex-direction:column; align-items:flex-start; padding-top:12px; }
+.product-detail-category { margin-bottom:10px; color:#0b6b3a; font-size:.75rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; }
+.product-detail-summary h1 { margin:0 0 16px; color:#1e2b58; font-family:'Libre Bodoni',Georgia,serif; font-size:clamp(2rem,4vw,3rem); line-height:1.12; }
+.product-detail-uses { margin:0; color:#3f4940; font-size:1rem; line-height:1.75; }
+.product-detail-facts { display:grid; width:100%; gap:16px; margin:24px 0; }
+.product-detail-facts > div { display:grid; gap:4px; padding:14px 16px; border:1px solid #dfe5df; border-radius:10px; background:#f7faf8; }
+.product-detail-facts span { color:#59635c; font-size:.76rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; }
+.product-detail-facts strong { color:#20242a; font-size:.9rem; font-weight:600; line-height:1.65; }
+.product-enquiry-button { display:inline-flex; min-height:48px; align-items:center; justify-content:center; gap:10px; padding:11px 22px; border-radius:999px; background:#124874; color:#fff; font-size:.9rem; font-weight:800; }
+.product-enquiry-button:hover { background:#0b6b3a; color:#fff; }
+.product-detail-note { margin:14px 0 0; color:#68736b; font-size:.78rem; }
+.product-detail-information { padding:54px 0; background:#f1f4f2; }
+.product-information-layout { display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px,6vw,72px); }
+.product-information-layout .eyebrow { color:#0b6b3a; font-size:.74rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.product-information-layout h2 { margin:7px 0 12px; color:#1e2b58; font-family:'Libre Bodoni',Georgia,serif; font-size:clamp(1.6rem,3vw,2.2rem); }
+.product-information-layout h2::after { display:none; }
+.product-information-layout p { margin:0; color:#3f4940; line-height:1.75; }
+.product-composition { align-self:start; padding:20px 22px; border:1px solid #dfe5df; border-radius:12px; background:#fff; }
+.product-composition summary { color:#1e2b58; font-weight:800; cursor:pointer; }
+.product-composition p { padding-top:12px; }
+.product-detail-backlink { padding-top:28px; padding-bottom:48px; }
+.product-detail-backlink a { color:#0b6b3a; font-weight:800; }
+.catalog-template { position:relative; }
+.catalog-details h3 a { color:#1e2b58; }
+.catalog-details h3 a:hover { color:#0b6b3a; }
+@media (max-width:760px) {
+  .product-detail-hero { grid-template-columns:1fr; gap:24px; padding-bottom:44px; }
+  .product-gallery-main { max-height:580px; }
+  .product-detail-summary { padding-top:0; }
+  .product-information-layout { grid-template-columns:1fr; }
+}
+@media (max-width:640px) {
+  .product-breadcrumb { padding-top:16px; padding-bottom:12px; font-size:.75rem; }
+  .product-detail-hero { gap:20px; padding-top:8px; }
+  .product-gallery-main { border-radius:10px; }
+  .product-detail-summary h1 { font-size:2rem; }
+  .product-detail-uses { font-size:.9rem; }
+  .product-detail-facts { gap:10px; margin:18px 0; }
+  .product-enquiry-button { width:100%; }
+  .product-detail-information { padding:38px 0; }
+  .product-composition { padding:16px; }
 }
