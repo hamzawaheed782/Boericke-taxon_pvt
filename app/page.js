@@ -120,14 +120,28 @@ export default function Home() {
           <div className="reference-section-heading"><h2>Targeted Health Care</h2><p>Dedicated homoeopathic care guides for everyday organ and system wellness.</p></div>
           <div className="reference-care-grid">
             {[
-              [1, '/templates/category-syrup.jpg', 'Stomach Care', 'Stomach & Digestive Balance', 'Gentle homoeopathic support for acidity, indigestion, and everyday gastric comfort.'],
-              [9, '/templates/category-drops-syrups.png', 'Lungs Care', 'Lungs & Respiratory Relief', 'Classical dilutions and drops formulated to soothe seasonal cough, congestion, and clear breathing.'],
-              [6, '/templates/category-dilutions.png', 'Heart & Blood', 'Heart & Blood Pressure Support', 'Targeted circulatory drops crafted to help maintain steady blood pressure and daily vitality.'],
-              [41, '/templates/category-ointments.png', 'Joints & Mobility', 'Joint & Muscle Comfort', 'External herbal-homoeopathic oil blend for soothing stiff joints, backaches, and muscle strain.'],
-            ].map(([page, image, category, title, text]) => {
+              [1, '/templates/digestive-care-herbs.png', 'Stomach Care', 'Stomach & Digestive Balance', 'Gentle homoeopathic support for acidity, indigestion, and everyday gastric comfort.', 'Mint leaves, fennel seeds, and chamomile for stomach and digestive care'],
+              [9, '/templates/lungs-care-botanical.png', 'Lungs Care', 'Lungs & Respiratory Relief', 'Classical dilutions and drops formulated to soothe seasonal cough, congestion, and clear breathing.', 'Fresh eucalyptus leaves for lungs and respiratory care'],
+              [6, '/templates/heart-blood-berries.png', 'Heart & Blood', 'Heart & Blood Pressure Support', 'Targeted circulatory drops crafted to help maintain steady blood pressure and daily vitality.', 'Hawthorn berries and botanical leaves for heart and blood care'],
+              [41, '/templates/joint-muscle-herbs-v2.png', 'Joints & Mobility', 'Joint & Muscle Comfort', 'External herbal-homoeopathic oil blend for soothing stiff joints, backaches, and muscle strain.', 'Arnica blossoms and rosemary for joint and muscle comfort'],
+            ].map(([page, image, category, title, text, imageAlt]) => {
               const product = getProductById(page);
               return product ? (
-                <article className="reference-care-card" key={product.id}><Link href={`/products/${product.id}/`} className="reference-care-image"><Image src={image} alt="" width={720} height={420} /></Link><div className="reference-care-copy"><div className="reference-care-meta"><span>{category}</span><span>{product.name}</span></div><h3><Link href={`/products/${product.id}/`}>{title}</Link></h3><p>{text}</p><Link href={`/products/${product.id}/`}>View {product.name} <span aria-hidden="true">›</span></Link></div></article>
+                <article className="reference-care-card" key={product.id}>
+                  <Link href={`/products/${product.id}/`} className="reference-care-image" aria-label={`View ${product.name}`}>
+                    <Image src={image} alt={imageAlt} width={900} height={560} />
+                  </Link>
+                  <div className="reference-care-content">
+                    <div className="reference-care-copy">
+                      <div className="reference-care-meta"><span>{category}</span><span>{product.name}</span></div>
+                      <h3><Link href={`/products/${product.id}/`}>{title}</Link></h3>
+                      <p>{text}</p>
+                    </div>
+                    <div className="reference-care-action">
+                      <Link href={`/products/${product.id}/`}>View {product.name}<span aria-hidden="true">›</span></Link>
+                    </div>
+                  </div>
+                </article>
               ) : null;
             })}
           </div>
