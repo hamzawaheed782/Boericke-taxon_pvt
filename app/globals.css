@@ -185,8 +185,8 @@ footer h3 { color:#fff; margin-bottom:12px; }
 .reference-button-primary { background:#124874; color:#fff; }
 .reference-button-primary:hover { background:#31608e; color:#fff; }
 .reference-button-secondary { border:1px solid #bfc9be; background:#fff; color:#1e2b58; }
-.reference-banner-image { height:390px; overflow:hidden; border:1px solid #bfc9be66; border-radius:14px; background:#fff; }
-.reference-banner-image img { width:100%; height:100%; object-fit:contain; }
+.reference-banner-image { overflow:hidden; border:1px solid #bfc9be66; border-radius:14px; background:#fff; }
+.reference-banner-image img { display:block; width:100%; height:auto; border-radius:12px; }
 .reference-banner-arrow { position:absolute; top:50%; z-index:2; width:38px; height:38px; transform:translateY(-50%); border:1px solid #bfc9be99; border-radius:50%; background:#ffffffdd; color:#181c1b; font-size:1.6rem; line-height:1; }
 .reference-banner-prev { left:14px; } .reference-banner-next { right:14px; }
 .reference-banner-dots { position:absolute; bottom:16px; left:58%; display:flex; gap:8px; }
@@ -268,7 +268,6 @@ footer h3 { color:#fff; margin-bottom:12px; }
   .reference-banner-shell { height:440px; }
   .reference-banner-slide { grid-template-columns:52% 48%; padding:32px 44px; }
   .reference-banner-copy h1 { font-size:3rem; }
-  .reference-banner-image { height:330px; }
   .reference-banner-dots { left:52%; }
   .reference-product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
@@ -297,14 +296,14 @@ footer h3 { color:#fff; margin-bottom:12px; }
   .reference-home-banner { padding:12px 12px 0; }
   .reference-banner-shell { height:auto; min-height:610px; border-radius:14px; }
   .reference-banner-track { height:610px; }
-  .reference-banner-slide { grid-template-columns:1fr; grid-template-rows:auto 260px; align-content:start; gap:16px; padding:30px 18px 44px; text-align:center; }
+  .reference-banner-slide { grid-template-columns:1fr; grid-template-rows:auto auto; align-content:start; gap:16px; padding:30px 18px 44px; text-align:center; }
   .reference-banner-copy { align-items:center; padding:0; }
   .reference-banner-badge { margin-bottom:14px; }
   .reference-banner-copy h1 { max-width:330px; margin-bottom:12px; font-size:2.55rem; }
   .reference-banner-copy p { max-width:330px; margin-bottom:18px; font-size:.88rem; }
   .reference-banner-actions { justify-content:center; }
   .reference-button { min-height:40px; padding:9px 18px; }
-  .reference-banner-image { width:100%; height:260px; }
+  .reference-banner-image { width:100%; }
   .reference-banner-arrow { display:none; }
   .reference-banner-dots { left:0; bottom:12px; width:100%; justify-content:center; }
   .reference-wrap { padding:0 16px; }

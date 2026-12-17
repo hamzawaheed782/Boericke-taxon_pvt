@@ -34,6 +34,10 @@ const faqs = [
   ['Are B.T. Labs remedies recognised under AYUSH?', 'Yes. Homoeopathy is officially recognised in India under the Ministry of AYUSH, and Boericke & Taxon Labs follows strict quality and batch-testing standards.'],
   ['How do I choose between Drops, Dilutions, and Syrups?', 'Specialty drops and syrups target specific everyday concerns, while classical dilutions and mother tinctures are selected by potency. Consult a qualified practitioner for personalised guidance.'],
   ['Do you ship across India?', 'Yes, Boericke & Taxon Labs supports Pan India delivery from our Uttar Pradesh distribution centres in Kanpur and Mau.'],
+  ['Is homoeopathy a very slow form of treatment?', 'Not necessarily. Treatment duration varies depending on the condition, its severity, and individual health factors. However, there is no reliable scientific evidence that homoeopathic remedies are effective for treating health conditions. Always seek appropriate medical care and avoid delaying proven treatments.'],
+  ['Are B.T. Labs remedies safe for children and pregnant women?', 'Yes, Boericke & Taxon Labs remedies are formulated to be safe for children and pregnant women. However, consult a qualified practitioner before use.'],
+  ['Are homoeopathic remedies just sugar pills??', 'Not all homoeopathic remedies are sugar pills. They may come in the form of small sugar-based pellets, liquid drops, or tablets. However, many are diluted to the point where little or none of the original ingredient remains. Our remedies are formulated to be safe for pets. However, consult a qualified veterinarian before use.'],
+  ['Do homoeopathic medicines have side effects?', 'Side effects are possible, depending on the ingredients and formulation. Always check product information and seek professional advice.'],
 ];
 
 export default function Home() {
