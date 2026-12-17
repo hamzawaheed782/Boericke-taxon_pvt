@@ -9,7 +9,8 @@ export function getPosts() {
   return fs.readdirSync(postsDir)
     .filter((file) => file.endsWith('.json'))
     .map((file) => {
-      const data = JSON.parse(fs.readFileSync(path.join(postsDir, file), 'utf8'));
+      const source = fs.readFileSync(path.join(postsDir, file), 'utf8').replace(/^\uFEFF/, '');
+      const data = JSON.parse(source);
       return {
         slug: file.slice(0, -'.json'.length),
         title: data.title,
