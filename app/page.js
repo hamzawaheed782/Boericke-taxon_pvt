@@ -103,7 +103,18 @@ export default function Home() {
           <div className="reference-section-heading centered"><h2>Quality You Can Trust</h2><p>Certified standards behind every Boericke &amp; Taxon Labs formulation.</p></div>
           <div className="reference-quality-grid">
             {[['AYUSH', 'Recognised System', '✓'], ['FSSAI', 'Quality & Safety', '✓'], ['Made in India', 'Kanpur & Mau Units', '◆'], ['GMP Tested', 'Batch Purity Verified', '✓']].map(([title, text, mark]) => (
-              <article className="reference-quality-card" key={title}><span>{mark}</span><h3>{title}</h3><p>{text}</p></article>
+              <article className="reference-quality-card" key={title}>
+                {title === 'AYUSH'
+                  ? <Image className="reference-quality-ayush" src="/ayush-logo.png" alt="Licensed Ministry of AYUSH" width={96} height={96} />
+                  : title === 'FSSAI'
+                  ? <Image className="reference-quality-logo" src="/fssai-logo.png" alt="FSSAI" width={112} height={112} />
+                  : title === 'Made in India'
+                  ? <Image className="reference-quality-made-in-india" src="/made-in-india-logo.png" alt="Made in India" width={144} height={144} />
+                  : title === 'GMP Tested'
+                  ? <Image className="reference-quality-gmp" src="/gmp-logo.png" alt="GMP Certified" width={160} height={160} />
+                  : <span>{mark}</span>}
+                <h3>{title}</h3><p>{text}</p>
+              </article>
             ))}
           </div>
           <div className="reference-faq">
