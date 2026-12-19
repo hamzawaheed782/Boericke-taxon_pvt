@@ -67,7 +67,12 @@ export default function Home() {
             {bestSellers.map((product) => (
               <article className="reference-product-card" key={product.page}>
                 <Link href={`/products/${product.page}/`} className="reference-product-image" aria-label={`View ${product.name}`}>
-                  <Image src={`/catalog/${product.page}.jpg`} alt={`${product.name} catalogue image`} width={720} height={720} />
+                  <Image
+                    src={product.page === 1 ? '/acidin-feature.png' : product.page === 6 ? '/bepeedin-feature.png' : product.page === 41 ? '/pain-killer-oil-feature.png' : product.page === 25 ? '/leucoderm-feature.png' : `/catalog/${product.page}.jpg`}
+                    alt={`${product.name} ${product.page === 1 || product.page === 6 || product.page === 41 || product.page === 25 ? 'product photo' : 'catalogue image'}`}
+                    width={720}
+                    height={product.page === 6 ? 960 : 720}
+                  />
                 </Link>
                 <div className="reference-product-copy">
                   <span>{product.label}</span>
