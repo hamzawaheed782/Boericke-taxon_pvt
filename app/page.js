@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import Banner from './components/Banner';
-import Slot from './components/Slot';
 import { findBanners } from './images';
 import { company } from './data';
 import { getProductById } from './products/productData';
@@ -89,7 +88,7 @@ export default function Home() {
               const product = getProductById(page);
               return product ? (
                 <article className="reference-top-card" key={product.id}>
-                  <Link href={`/products/${product.id}/`} className="reference-top-image"><Image src={product.images[0]} alt={product.name} width={520} height={420} /></Link>
+                  <Link href={`/products/${product.id}/`} className={`reference-top-image${page === 60 || page === 61 ? ' reference-top-feature-image' : ''}`}><Image src={page === 60 ? '/mother-tincture-feature.png' : page === 61 ? '/dilution-feature.png' : product.images[0]} alt={product.name} width={520} height={420} /></Link>
                   <div className="reference-top-copy"><span>{label}</span><h3><Link href={`/products/${product.id}/`}>{product.name}</Link></h3><Link href={`/products/${product.id}/`}>View Product →</Link></div>
                 </article>
               ) : null;
@@ -161,7 +160,9 @@ export default function Home() {
 
       <section id="our-story" className="reference-section reference-story">
         <div className="reference-wrap reference-story-layout">
-          <div className="reference-story-image"><Slot name="approach" alt="Homoeopathic preparation and natural ingredients" className="wide" /></div>
+          <div className="reference-story-image">
+            <Image className="reference-story-photo" src="/our-story-lab.png" alt="Homoeopathic preparations and botanical ingredients in a laboratory" width={1024} height={682} />
+          </div>
           <div className="reference-story-copy">
             <h2>Our Story: Boericke &amp; Taxon Labs Since 2010</h2>
             <p>{company.legalName} is an Indian private limited company associated with the homoeopathic medicine sector, incorporated on 14 December 2010.</p>
