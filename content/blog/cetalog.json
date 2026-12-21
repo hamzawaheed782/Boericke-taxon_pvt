@@ -72,14 +72,6 @@
         "catagory":  "respiratory"
     },
     {
-        "template num":  "10",
-        "composition":  "Not specified (Product: Coughdin Syrup / Drops)",
-        "uses":  "Relief from all types of dry and wet (productive) coughs and throat irritation. Addresses coughs associated with asthma, cold, GERD, sleep apnea, vocal cord dysfunction, allergies, COVID, flu, lung infections, cystic fibrosis, COPD, acute bronchitis, and bronchiectasis. Relaxes airway muscles, reduces mucus viscosity, clears phlegm, and opens throat airways for easier breathing.",
-        "dosage":  "Not specified",
-        "quantity":  "Not specified",
-        "catagory":  "respiratory"
-    },
-    {
         "template num":  "11",
         "composition":  "Each ml contains: Ocimum Canum Q 0.20 ml, Ocimum Sanctum Q 0.30 ml, Ocimum Granatum Q 0.10 ml, Justicia Adhatoda Q 0.10 ml, Zingiber Officinale Q 0.10 ml, Syrup 2.50 ml, Caramel Colour 0.02 ml, Purified Water Q.S., Alcohol Content 9.60% v/v",
         "uses":  "Relief from all types of cough. Effective for acute and chronic cough, catarrhal influenza, irritating and spasmodic cough, cold, sore throat, blocked nose, asthma, smoker\u0027s cough, whooping cough, and tubercular cough. Useful in laryngitis, bronchitis, and tracheitis.",
@@ -264,14 +256,6 @@
         "catagory":  "nervous"
     },
     {
-        "template num":  "34",
-        "composition":  "Not specified (Product: Morning Fresh)",
-        "uses":  "For gas and constipation. Eliminates heartburn, helps treat constipation, eases bowel movements, removes stomach gas and acidity, aids food digestion, treats vomiting and indigestion, and addresses common IBS symptoms (constipation, diarrhea, mixed bowel habits, mucus in stool, incomplete evacuation, and frequent loose stools).",
-        "dosage":  "Not specified",
-        "quantity":  "Not specified",
-        "catagory":  "bowel"
-    },
-    {
         "template num":  "35",
         "composition":  "Each ml contains: Bryonia Alba Q 0.10 ml, Cascara Sagrada Q 0.10 ml, Senna Q 0.10 ml, Terminalia Arjuna Q 0.10 ml, Syrup 2.00 ml, Caramel Colour 0.01 ml, Purified Water Q.S., Alcohol Content 2.50% v/v",
         "uses":  "For gas and constipation. An effective purgative in chronic constipation and intestinal toxemia; harmlessly relieves habitual constipation accompanied by gas troubles.",
@@ -349,14 +333,6 @@
         "uses":  "Guidelines for knee pain relief and arthritis prevention. Recommends consulting a doctor for joint pain and stiffness, maintaining a daily routine, regular exercise and walking, using a cane on stairs, avoiding cold air/water/dampness, avoiding sitting cross-legged with knee pain, protecting joints from injury, proper posture, avoiding obesity and smoking, consuming a calcium and Vitamin D-rich diet, avoiding overly soft mattresses, exercising 30 minutes 5 days a week, practicing yoga/stress management, and getting adequate sleep.",
         "dosage":  "Not specified",
         "quantity":  "Not specified",
-        "catagory":  "ortho"
-    },
-    {
-        "template num":  "45",
-        "composition":  "Each 5ml. Contains: Acid. Benz 3X 0.10 ml, Colchicum 3X 0.10 ml, Dulcamara 3X 0.05 ml, Ledum Pal 3X 0.50 ml, Natrum Salicylic 3X 0.50 gm, Rhus Tox 3X 0.25 ml, Arnica Mont 3X 0.05 ml, Gelsemium 3X 0.05 ml, Rhododendron 3X 0.05 ml, Ruta G 3X 0.05 ml, Syrup of Sugar 1.00 ml, Colour Caramel 0.05 ml, Flavour 0.03 ml, Purified Water. Q.S., Alcohol Strength 10.5 V/V",
-        "uses":  "Syrup for rheumatic pain. Treats osteoarthritis, rheumatoid arthritis, sciatica, joint pain, muscle and bone inflammation, swelling with pain, sprains, strains, and gout. Anti-inflammatory action improves mobility and reduces stiffness.",
-        "dosage":  "2 teaspoonful thrice a day or as directed by the physician.",
-        "quantity":  "100 ml., 200 ml., 450 ml.",
         "catagory":  "ortho"
     },
     {
