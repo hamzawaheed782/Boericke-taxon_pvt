@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import Banner from './components/Banner';
-import Slot from './components/Slot';
 import { findBanners } from './images';
 import { company } from './data';
 import { getProductById } from './products/productData';
@@ -73,7 +72,12 @@ export default function Home() {
             {bestSellers.map((product) => (
               <article className="reference-product-card" key={product.page}>
                 <Link href={`/products/${product.page}/`} className="reference-product-image" aria-label={`View ${product.name}`}>
-                  <Image src={`/catalog/${product.page}.jpg`} alt={`${product.name} catalogue image`} width={720} height={720} />
+                  <Image
+                    src={product.page === 1 ? '/acidin-feature.png' : product.page === 6 ? '/bepeedin-feature.png' : product.page === 41 ? '/pain-killer-oil-feature.png' : product.page === 25 ? '/leucoderm-feature.png' : `/catalog/${product.page}.jpg`}
+                    alt={`${product.name} ${product.page === 1 || product.page === 6 || product.page === 41 || product.page === 25 ? 'product photo' : 'catalogue image'}`}
+                    width={720}
+                    height={product.page === 6 ? 960 : 720}
+                  />
                 </Link>
                 <div className="reference-product-copy">
                   <span>{product.label}</span>
@@ -94,7 +98,7 @@ export default function Home() {
               const product = getProductById(page);
               return product ? (
                 <article className="reference-top-card" key={product.id}>
-                  <Link href={`/products/${product.id}/`} className="reference-top-image"><Image src={product.images[0]} alt={product.name} width={520} height={420} /></Link>
+                  <Link href={`/products/${product.id}/`} className="reference-top-image"><Image src={page === 60 ? '/mother-tincture-feature.png' : page === 61 ? '/dilution-feature.png' : product.images[0]} alt={product.name} width={520} height={390} /></Link>
                   <div className="reference-top-copy"><span>{label}</span><h3><Link href={`/products/${product.id}/`}>{product.name}</Link></h3><Link href={`/products/${product.id}/`}>View Product →</Link></div>
                 </article>
               ) : null;
@@ -166,7 +170,9 @@ export default function Home() {
 
       <section id="our-story" className="reference-section reference-story">
         <div className="reference-wrap reference-story-layout">
-          <div className="reference-story-image"><Slot name="approach" alt="Homoeopathic preparation and natural ingredients" className="wide" /></div>
+          <div className="reference-story-image">
+            <Image className="reference-story-photo" src="/our-story-lab.png" alt="Homoeopathic preparations and botanical ingredients in a laboratory" width={1024} height={682} />
+          </div>
           <div className="reference-story-copy">
             <h2>Our Story: Boericke &amp; Taxon Labs Since 2010</h2>
             <p>{company.legalName} is an Indian private limited company associated with the homoeopathic medicine sector, incorporated on 14 December 2010.</p>
