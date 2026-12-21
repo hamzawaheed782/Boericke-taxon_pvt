@@ -21,21 +21,26 @@ export default function Homoeopathy() {
 
       <section className="tint principle-section" id="principles">
         <div className="wrap section">
-          <div className="section-heading">
-            <span className="eyebrow">An introduction</span>
-            <h2>Core Principles</h2>
-            <p>These are ideas that have traditionally guided homoeopathic practice; they are not established evidence of treatment effectiveness.</p>
+          <div className="principle-heading">
+            <div>
+              <span className="eyebrow">An introduction</span>
+              <h2>Core Principles</h2>
+            </div>
+            <p>Four foundational pillars established by Dr. Samuel Hahnemann that guide classical homoeopathic prescribing and preparation.</p>
           </div>
           <div className="principle-grid">
             {[
-              ['01', 'Law of Similars', 'The traditional principle is often summarised as “like cures like.”'],
-              ['02', 'Individualised Care', 'Practitioners may consider a person’s wider symptoms and circumstances when selecting a remedy.'],
-              ['03', 'Dilution & Potentisation', 'Homoeopathic preparations may be made through repeated dilution and shaking.'],
-              ['04', 'Traditional Sources', 'Remedies may be prepared from a range of substances, including botanical and mineral sources.'],
-            ].map(([number, title, text]) => (
+              ['I', 'Law of Similars', 'Translated as “like cures like,” a natural substance capable of producing specific symptoms in a healthy person can gently stimulate recovery when given in minute doses of matching symptoms.', '⚖'],
+              ['II', 'Minimum Dose & Potentisation', 'Remedies undergo precise stepwise dilution and vigorous shaking (succussion) so the smallest effective dose works gently without toxic burden or harsh side effects.', '◉'],
+              ['III', 'Individualisation', 'Two people with the same diagnosis may receive different remedies. Practitioners evaluate physical symptoms, triggers, sleep, and overall constitution to select the closest match.', '♟'],
+              ['IV', 'Gentle Self-Regulation', 'Rather than masking isolated discomfort, homoeopathic formulations aim to support the body’s own restorative balance across acute and chronic everyday conditions.', '♧'],
+            ].map(([number, title, text, icon]) => (
               <article className="principle-card" key={number}>
-                <span className="principle-number">{number}</span>
-                <div><h3>{title}</h3><p>{text}</p></div>
+                <span className="principle-label">Principle {number === 'I' ? 'I · Similia Similibus Curantur' : number === 'II' ? 'II · Serial Dilution & Succussion' : number === 'III' ? 'III · Cons Emotional Care' : 'IV · Holistic Support'}</span>
+                <div className="principle-card-content">
+                  <span className="principle-number" aria-hidden="true">{icon}</span>
+                  <div><h3>{title}</h3><p>{text}</p></div>
+                </div>
               </article>
             ))}
           </div>
@@ -44,20 +49,24 @@ export default function Homoeopathy() {
 
       <section className="dosage-section">
         <div className="wrap section">
-          <div className="section-heading">
-            <span className="eyebrow">Product formats</span>
-            <h2>Homoeopathic Dosage Forms</h2>
-            <p>Our catalogue includes a range of forms. Always follow the product label and qualified practitioner guidance.</p>
+          <div className="dosage-heading">
+            <div>
+              <span className="eyebrow">How remedies are prepared</span>
+              <h2>Formulations Crafted at B.T. Labs</h2>
+            </div>
+            <Link href="/products/" className="text-link">Browse all products <span aria-hidden="true">→</span></Link>
           </div>
           <div className="dosage-grid">
             {[
-              { slug: 'tablet', name: 'Tablets', text: 'Easy to administer and dose.' },
-              { slug: 'liquid', name: 'Liquid', text: 'For those who prefer a non-solid form.' },
-              { slug: 'granule', name: 'Granules', text: 'Small, sweet pellets that dissolve in the mouth.' },
-              { slug: 'ointment', name: 'Ointments', text: 'For external application on the skin.' },
+              { number: '01', name: 'Mother Tinctures (Q)', text: 'Concentrated hydro-alcoholic extracts macerated from verified raw plants, roots, and barks—serving as the starting point for dilutions or prescribed directly.' },
+              { number: '02', name: 'Classical Dilutions', text: 'Prepared in decimal (X) and centesimal (C) potencies, such as 30C, 200C, and 1M following strict homoeopathic Pharmacopoeia of India (HPI) protocols.' },
+              { number: '03', name: 'Specialty Drops', text: 'Synergistic combinations like Beepeedin Drops formulated for convenience, daily dosing in water for speedy efficacy and systematic support.' },
+              { number: '04', name: 'Syrups & Tonics', text: 'Everyday family formulations including Acidin Syrup and Cacin Cough Syrup crafted for digestive balance and seasonal respiratory comfort.' },
+              { number: '05', name: 'Tablets & Triturations', text: 'Uniformly compressed lactose-based tablets such as Leucoderm Tablets, ensuring accurate potency and easy ready-made administration.' },
+              { number: '06', name: 'Oils & Lotions', text: 'External herbal-homoeopathic blends including BT Pain Killer Oil / Spray designed to soothe stiff joints, aches, and muscular strain.' },
             ].map((category) => (
-              <article className="dosage-card" key={category.slug}>
-                <span className="dosage-mark" aria-hidden="true">✦</span>
+              <article className="dosage-card" key={category.number}>
+                <span className="dosage-number">{category.number} · {category.number === '01' ? 'Botanical extracts' : category.number === '02' ? 'Potentised remedies' : category.number === '03' ? 'Targeted oral care' : category.number === '04' ? 'Palatable relief' : category.number === '05' ? 'Measured dosing' : 'Topical comfort'}</span>
                 <h3>{category.name}</h3>
                 <p>{category.text}</p>
               </article>
