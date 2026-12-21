@@ -207,7 +207,7 @@ footer h3 { color:#fff; margin-bottom:12px; }
 .reference-products .reference-section-heading h2 { font-size:2rem; }
 .reference-product-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
 .reference-product-card { overflow:hidden; border:1px solid #bfc9be66; border-radius:12px; background:#f1f4f2; }
-.reference-product-image { display:grid; grid-template-rows:minmax(0,1fr); height:220px; overflow:hidden; place-items:center; padding:14px; background:#fff; }
+.reference-product-image { display:grid; grid-template-rows:minmax(0,1fr); height:220px; overflow:hidden; place-items:center; padding:0; background:#fff; }
 .reference-product-image img { width:100%; height:100%; min-width:0; min-height:0; object-fit:contain; }
 .reference-product-copy { padding:16px; }
 .reference-product-copy > span,.reference-top-copy > span { color:#0b6b3a; font-size:.68rem; font-weight:800; text-transform:uppercase; }
@@ -216,10 +216,8 @@ footer h3 { color:#fff; margin-bottom:12px; }
 .reference-top-picks { padding-bottom:40px; }
 .reference-top-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
 .reference-top-card { display:grid; grid-template-columns:50% 50%; align-items:center; overflow:hidden; border:1px solid #bfc9be66; border-radius:12px; background:#f1f4f2; }
-.reference-top-image { height:220px; padding:12px; background:#fff; }
-.reference-top-image img { width:100%; height:100%; object-fit:contain; }
-.reference-top-feature-image { padding:0; }
-.reference-top-feature-image img { object-fit:cover; }
+.reference-top-image { height:auto; padding:0; background:#fff; }
+.reference-top-image img { display:block; width:100%; height:auto; object-fit:contain; }
 .reference-top-copy { padding:18px; }
 .reference-top-copy h3 { margin:6px 0 14px; font:700 1.12rem 'Manrope',sans-serif; }
 .reference-quality { background:#f7faf8; padding:64px 0; }
@@ -330,12 +328,11 @@ footer h3 { color:#fff; margin-bottom:12px; }
   .reference-products { padding-bottom:34px; }
   .reference-products .reference-section-heading h2 { font-size:1.5rem; }
   .reference-product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
-  .reference-product-image { height:150px; padding:8px; }
+  .reference-product-image { height:150px; }
   .reference-product-copy { padding:10px; }
   .reference-product-copy h3 { font-size:.82rem; }
   .reference-top-grid { grid-template-columns:1fr; }
   .reference-top-card { grid-template-columns:48% 52%; }
-  .reference-top-image { height:180px; }
   .reference-quality { padding:44px 0; }
   .reference-quality-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
   .reference-quality-card { min-height:130px; padding:12px 8px; }

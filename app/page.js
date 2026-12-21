@@ -98,7 +98,7 @@ export default function Home() {
               const product = getProductById(page);
               return product ? (
                 <article className="reference-top-card" key={product.id}>
-                  <Link href={`/products/${product.id}/`} className={`reference-top-image${page === 60 || page === 61 ? ' reference-top-feature-image' : ''}`}><Image src={page === 60 ? '/mother-tincture-feature.png' : page === 61 ? '/dilution-feature.png' : product.images[0]} alt={product.name} width={520} height={420} /></Link>
+                  <Link href={`/products/${product.id}/`} className="reference-top-image"><Image src={page === 60 ? '/mother-tincture-feature.png' : page === 61 ? '/dilution-feature.png' : product.images[0]} alt={product.name} width={520} height={390} /></Link>
                   <div className="reference-top-copy"><span>{label}</span><h3><Link href={`/products/${product.id}/`}>{product.name}</Link></h3><Link href={`/products/${product.id}/`}>View Product →</Link></div>
                 </article>
               ) : null;
