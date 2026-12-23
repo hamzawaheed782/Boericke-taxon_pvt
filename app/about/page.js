@@ -5,7 +5,7 @@ import { company } from '../data';
 
 const directorImages = {
   'Amit Kumar Dixit': '/directors/amit_kumar_dixit.jpeg',
-  'Pramod Kumar Singh': '/directors/pramod_kumar.jpeg',
+  'Dr. Pramod Kumar Singh': '/directors/pramod_kumar.jpeg',
   'Vijaya Laxmi': '/directors/vijay_laxmi.jpeg',
   'Amena Khatoon': '/directors/amena_khatoon.jpeg',
 };
