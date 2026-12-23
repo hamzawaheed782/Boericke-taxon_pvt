@@ -1,6 +1,14 @@
+import Image from 'next/image';
 import PageTitle from '../components/PageTitle';
 import Slot from '../components/Slot';
 import { company } from '../data';
+
+const directorImages = {
+  'Amit Kumar Dixit': '/directors/amit_kumar_dixit.jpeg',
+  'Pramod Kumar Singh': '/directors/pramod_kumar.jpeg',
+  'Vijaya Laxmi': '/directors/vijay_laxmi.jpeg',
+  'Amena Khatoon': '/directors/amena_khatoon.jpeg',
+};
 
 export const metadata = { title: 'About Us' };
 
@@ -39,7 +47,14 @@ export default function About() {
             <span className="eyebrow">Leadership</span>
             <h2>Our Directors</h2>
           </div>
-          <ul className="grid people director-grid">{company.directors.map((d) => <li key={d}><span aria-hidden="true">✦</span><h3>{d}</h3></li>)}</ul>
+          <ul className="grid people director-grid">
+            {company.directors.map((d) => (
+              <li key={d}>
+                <Image className="director-photo" src={directorImages[d]} alt={d} width={400} height={400} />
+                <h3>{d}</h3>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </>

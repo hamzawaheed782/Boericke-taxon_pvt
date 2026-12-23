@@ -449,7 +449,7 @@ nav a:hover, nav a.active { color:#0b6b3a; }
 .profile-table-wrap th { background:#f1f4f2; color:#1e2b58; }
 .director-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
 .director-grid li { padding:26px 18px; border:1px solid #dfe5df; border-top:3px solid #0b6b3a; border-radius:10px; background:#fff; }
-.director-grid li > span { display:block; margin-bottom:10px; color:#0b6b3a; font-size:1.4rem; }
+.director-photo { display:block; width:min(100%,220px); height:auto; aspect-ratio:1; object-fit:cover; border-radius:12px; margin:0 auto 16px; }
 .director-grid h3 { margin:0; font:700 .95rem 'Manrope',sans-serif; }
 .homoeopathy-hero { background:#fff; }
 .homoeopathy-hero-layout { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
