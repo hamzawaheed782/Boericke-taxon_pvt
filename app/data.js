@@ -17,7 +17,7 @@ export const company = {
     ['CIN', 'U74120UP2010PTC042817'],
     ['Registrar', 'Registrar of Companies, Kanpur'],
   ],
-  directors: ['Amit Kumar Dixit', 'Pramod Kumar Singh', 'Vijaya Laxmi', 'Amena Khatoon'],
+  directors: ['Amit Kumar Dixit', 'Dr. Pramod Kumar Singh', 'Vijaya Laxmi', 'Amena Khatoon'],
 };
 
 // Sheets from the printed catalogue
