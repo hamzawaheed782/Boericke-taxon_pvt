@@ -436,10 +436,10 @@ nav a:hover, nav a.active { color:#0b6b3a; }
 
 /* About and homoeopathy editorial layouts */
 .about-intro-section,.company-profile-section,.dosage-section { background:#fff; }
-.about-intro { gap:60px; }
+.about-intro { grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); gap:48px; }
 .about-intro-copy h2,.homoeopathy-hero-copy h1 { margin:0 0 16px; font-size:clamp(2rem,4vw,3rem); }
 .about-intro-copy p { max-width:570px; }
-.about-intro-image .slot,.homoeopathy-hero-image .slot { min-height:310px; border:0; border-radius:14px; background:#ebefed; }
+.about-intro-image .slot,.homoeopathy-hero-image .slot { min-height:330px; border:0; border-radius:18px; background:#ebefed; }
 .motto { color:#0b6b3a; font-size:1rem; }
 .company-profile { display:grid; grid-template-columns:minmax(230px,.7fr) minmax(0,1.3fr); gap:50px; align-items:start; }
 .company-profile .section-heading { margin:0; }
