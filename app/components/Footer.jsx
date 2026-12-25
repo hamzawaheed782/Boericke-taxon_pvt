@@ -10,8 +10,8 @@ export default function Footer() {
           <p>{company.legalName}</p>
         </div>
         <div>
-          <h3>Addresses</h3>
-          {company.addresses.map((a) => (
+          <h3>Address</h3>
+          {company.address.map((a) => (
             <p key={a.city}>
               <a
                 href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${a.city}, ${a.lines.join(' ')}`)}`}
